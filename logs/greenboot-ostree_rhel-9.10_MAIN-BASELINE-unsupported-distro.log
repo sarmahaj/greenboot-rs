@@ -1,0 +1,1686 @@
++ source /etc/os-release
+++ NAME='Red Hat Enterprise Linux'
+++ VERSION='9.10 (Plow)'
+++ ID=rhel
+++ ID_LIKE=fedora
+++ VERSION_ID=9.10
+++ PLATFORM_ID=platform:el9
+++ PRETTY_NAME='Red Hat Enterprise Linux 9.10 Beta (Plow)'
+++ ANSI_COLOR='0;31'
+++ LOGO=fedora-logo-icon
+++ CPE_NAME=cpe:/o:redhat:enterprise_linux:9::baseos
+++ HOME_URL=https://www.redhat.com/
+++ DOCUMENTATION_URL=https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9
+++ BUG_REPORT_URL=https://issues.redhat.com/
+++ REDHAT_BUGZILLA_PRODUCT='Red Hat Enterprise Linux 9'
+++ REDHAT_BUGZILLA_PRODUCT_VERSION=9.10
+++ REDHAT_SUPPORT_PRODUCT='Red Hat Enterprise Linux'
+++ REDHAT_SUPPORT_PRODUCT_VERSION='9.10 Beta'
+++ nproc
++ CPUS=4
+++ free -m
+++ grep -oP '\d+'
+++ head -n 1
+[0;36m
+------------------------------------------------------------------------------
+CI MACHINE SPECS
+------------------------------------------------------------------------------
+     Hostname: e6730368-09ec-4f16-be07-ac065f9853b1
+         User: root
+         CPUs: 4
+          RAM: 15445 MB
+         DISK: 249 GB
+         ARCH: x86_64
+       KERNEL: 5.14.0-769.el9.x86_64
+------------------------------------------------------------------------------
+CPU info
++ MEM=15445
+++ df --output=size -h /
+++ sed '1d;s/[^0-9]//g'
++ DISK=249
+++ uname -n
++ HOSTNAME=e6730368-09ec-4f16-be07-ac065f9853b1
+++ whoami
++ USER=root
+++ uname -m
++ ARCH=x86_64
+++ uname -r
++ KERNEL=5.14.0-769.el9.x86_64
++ echo -e '\033[0;36m'
++ cat
++ echo 'CPU info'
++ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+BIOS Vendor ID:                          Intel(R) Corporation
+Model name:                              Intel(R) Xeon(R) 6975P-C
+BIOS Model name:                         Intel(R) Xeon(R) 6975P-C
+CPU family:                              6
+Model:                                   173
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                1
+BogoMIPS:                                5400.00
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq monitor vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd ida arat vnmi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid bus_lock_detect cldemote movdiri movdir64b md_clear serialize amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities
+Virtualization:                          VT-x
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               96 KiB (2 instances)
+L1i cache:                               128 KiB (2 instances)
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                480 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS Not affected; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+[0m
++ echo -e '\033[0m'
+++ uuidgen
++ TEST_UUID=7a0915e3-213e-4d15-b6b2-534772e981d7
++ IMAGE_KEY=ostree-7a0915e3-213e-4d15-b6b2-534772e981d7
++ GUEST_ADDRESS=192.168.100.50
++ SSH_USER=admin
++ OS_NAME=rhel-edge
++ IMAGE_TYPE=edge-commit
++ PROD_REPO_URL=http://192.168.100.1/repo
++ CONSOLE_LOG=/tmp/vm-console.log
+++ mktemp -d
++ TEMPDIR=/tmp/tmp.oTwebTq861
++ BLUEPRINT_FILE=/tmp/tmp.oTwebTq861/blueprint.toml
++ HTTPD_PATH=/var/www/html
++ KS_FILE=/var/www/html/ks.cfg
++ COMPOSE_START=/tmp/tmp.oTwebTq861/compose-start-ostree-7a0915e3-213e-4d15-b6b2-534772e981d7.json
++ COMPOSE_INFO=/tmp/tmp.oTwebTq861/compose-info-ostree-7a0915e3-213e-4d15-b6b2-534772e981d7.json
++ BOOT_ARGS=uefi
++ SSH_OPTIONS=(-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=5)
++ SSH_KEY=key/ostree_key
++ sudo dnf install -y glibc-langpack-en
+Last metadata expiration check: 0:01:19 ago on Thu 10 Dec 2026 12:31:39 PM UTC.
+Dependencies resolved.
+================================================================================
+ Package                Arch        Version              Repository        Size
+================================================================================
+Installing:
+ glibc-langpack-en      x86_64      2.34-290.el9_9       rhel-BaseOS      669 k
+
+Transaction Summary
+================================================================================
+Install  1 Package
+
+Total download size: 669 k
+Installed size: 5.7 M
+Downloading Packages:
+glibc-langpack-en-2.34-290.el9_9.x86_64.rpm     3.1 MB/s | 669 kB     00:00    
+--------------------------------------------------------------------------------
+Total                                           3.1 MB/s | 669 kB     00:00     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : glibc-langpack-en-2.34-290.el9_9.x86_64                1/1 
+  Running scriptlet: glibc-langpack-en-2.34-290.el9_9.x86_64                1/1 
+  Verifying        : glibc-langpack-en-2.34-290.el9_9.x86_64                1/1 
+
+Installed:
+  glibc-langpack-en-2.34-290.el9_9.x86_64                                       
+
+Complete!
++ sudo localectl set-locale LANG=en_US.UTF-8
+[1;32mInstall required packages[0m
++ greenprint 'Install required packages'
++ echo -e '\033[1;32mInstall required packages\033[0m'
++ sudo dnf install -y --nogpgcheck httpd osbuild osbuild-composer composer-cli ansible-core podman qemu-img firewalld qemu-kvm libvirt-client libvirt-daemon-kvm libvirt-daemon virt-install lorax gobject-introspection
+Last metadata expiration check: 0:01:21 ago on Thu 10 Dec 2026 12:31:39 PM UTC.
+Package firewalld-1.3.4-21.el9.noarch is already installed.
+Package gobject-introspection-1.68.0-11.el9.x86_64 is already installed.
+Dependencies resolved.
+=========================================================================================================
+ Package                                  Arch    Version                           Repository       Size
+=========================================================================================================
+Installing:
+ ansible-core                             x86_64  1:2.14.18-6.el9                   rhel-AppStream  2.6 M
+ httpd                                    x86_64  2.4.62-17.el9_9                   rhel-AppStream   55 k
+ libvirt-client                           x86_64  11.10.0-20.el9                    rhel-AppStream  474 k
+ libvirt-daemon                           x86_64  11.10.0-20.el9                    rhel-AppStream  229 k
+ libvirt-daemon-kvm                       x86_64  11.10.0-20.el9                    rhel-AppStream   37 k
+ lorax                                    x86_64  34.9.33-1.el9                     rhel-AppStream  194 k
+ osbuild                                  x86_64  196-1.el9                         rhel-AppStream  325 k
+ osbuild-composer                         x86_64  176-1.el9                         rhel-AppStream   27 k
+ podman                                   x86_64  6:5.8.5-5.el9_9                   rhel-AppStream   17 M
+ qemu-img                                 x86_64  17:10.1.0-26.el9                  rhel-AppStream  2.6 M
+ qemu-kvm                                 x86_64  17:10.1.0-26.el9                  rhel-AppStream   65 k
+ virt-install                             noarch  5.1.0-1.el9                       rhel-AppStream   47 k
+ weldr-client                             x86_64  35.12-4.el9_6                     rhel-AppStream  3.3 M
+Installing dependencies:
+ aardvark-dns                             x86_64  3:1.17.1-1.el9                    rhel-AppStream  866 k
+ adobe-source-code-pro-fonts              noarch  2.030.1.050-12.el9.1              rhel-BaseOS     836 k
+ apr                                      x86_64  1.7.0-12.el9_3                    rhel-AppStream  126 k
+ apr-util                                 x86_64  1.6.1-23.el9_8.1                  rhel-AppStream  101 k
+ apr-util-bdb                             x86_64  1.6.1-23.el9_8.1                  rhel-AppStream   18 k
+ avahi-libs                               x86_64  0.8-24.el9                        rhel-BaseOS      73 k
+ bison                                    x86_64  3.7.4-5.el9                       rhel-AppStream  947 k
+ boost-filesystem                         x86_64  1.75.0-14.el9                     rhel-AppStream   62 k
+ boost-iostreams                          x86_64  1.75.0-14.el9                     rhel-AppStream   43 k
+ boost-system                             x86_64  1.75.0-14.el9                     rhel-AppStream   18 k
+ boost-thread                             x86_64  1.75.0-14.el9                     rhel-AppStream   60 k
+ bootc                                    x86_64  1.17.5-1.el9                      rhel-AppStream  7.4 M
+ bubblewrap                               x86_64  0.6.3-1.el9_9.1                   rhel-BaseOS      66 k
+ bzip2                                    x86_64  1.0.8-11.el9                      rhel-BaseOS      62 k
+ capstone                                 x86_64  4.0.2-13.el9_8                    rhel-AppStream  762 k
+ composefs                                x86_64  1.0.8-1.el9                       rhel-AppStream   68 k
+ composefs-libs                           x86_64  1.0.8-1.el9                       rhel-AppStream   57 k
+ conmon                                   x86_64  3:2.2.1-2.el9                     rhel-AppStream   54 k
+ container-selinux                        noarch  4:2.250.0-1.el9                   rhel-AppStream   67 k
+ containers-common                        x86_64  5:5.8-2.el9                       rhel-AppStream  171 k
+ cpp                                      x86_64  11.5.0-17.el9_9                   rhel-AppStream   11 M
+ crun                                     x86_64  1.29.1-1.el9                      rhel-AppStream  270 k
+ cryptsetup                               x86_64  2.8.8-1.el9                       rhel-BaseOS     365 k
+ cyrus-sasl-gssapi                        x86_64  2.1.27-22.el9                     rhel-BaseOS      25 k
+ daxctl-libs                              x86_64  82-1.el9                          rhel-BaseOS      41 k
+ device-mapper-event                      x86_64  9:1.02.207-6.el9_9.1              rhel-BaseOS      40 k
+ device-mapper-event-libs                 x86_64  9:1.02.207-6.el9_9.1              rhel-BaseOS      37 k
+ device-mapper-multipath-libs             x86_64  0.8.7-48.el9                      rhel-BaseOS     296 k
+ device-mapper-persistent-data            x86_64  1.1.0-1.el9                       rhel-BaseOS     1.1 M
+ dnsmasq                                  x86_64  2.85-21.el9_9                     rhel-AppStream  334 k
+ dosfstools                               x86_64  4.2-3.el9                         rhel-BaseOS     160 k
+ dyninst                                  x86_64  13.0.0-1.el9                      rhel-AppStream  3.7 M
+ edk2-ovmf                                noarch  20241117-10.el9                   rhel-AppStream  6.1 M
+ elfutils-devel                           x86_64  0.197-1.el9                       rhel-AppStream   58 k
+ elfutils-libelf-devel                    x86_64  0.197-1.el9                       rhel-AppStream  133 k
+ flac-libs                                x86_64  1.3.3-10.el9_2.1                  rhel-AppStream  221 k
+ flex                                     x86_64  2.6.4-9.el9                       rhel-AppStream  318 k
+ fonts-filesystem                         noarch  1:2.0.5-7.el9.1                   rhel-BaseOS      11 k
+ fuse                                     x86_64  2.9.9-17.el9                      rhel-BaseOS      84 k
+ fuse-common                              x86_64  3.10.2-9.el9                      rhel-BaseOS     8.5 k
+ fuse-overlayfs                           x86_64  1.17-1.el9                        rhel-AppStream   74 k
+ fuse3                                    x86_64  3.10.2-9.el9                      rhel-AppStream   57 k
+ fuse3-libs                               x86_64  3.10.2-9.el9                      rhel-AppStream   93 k
+ gcc                                      x86_64  11.5.0-17.el9_9                   rhel-AppStream   32 M
+ glib-networking                          x86_64  2.68.3-3.el9_9.1                  rhel-BaseOS     190 k
+ glibc-devel                              x86_64  2.34-290.el9_9                    rhel-AppStream   46 k
+ glibc-headers                            x86_64  2.34-290.el9_9                    rhel-AppStream  554 k
+ gnutls-dane                              x86_64  3.8.10-9.el9_8                    rhel-AppStream   26 k
+ gnutls-utils                             x86_64  3.8.10-9.el9_8                    rhel-AppStream  299 k
+ gsettings-desktop-schemas                x86_64  40.0-8.el9                        rhel-BaseOS     682 k
+ gsm                                      x86_64  1.0.19-6.el9                      rhel-AppStream   36 k
+ httpd-core                               x86_64  2.4.62-17.el9_9                   rhel-AppStream  1.5 M
+ httpd-filesystem                         noarch  2.4.62-17.el9_9                   rhel-AppStream   19 k
+ httpd-tools                              x86_64  2.4.62-17.el9_9                   rhel-AppStream   89 k
+ ipxe-roms-qemu                           noarch  20200823-9.git4bd064de.el9        rhel-AppStream  680 k
+ iscsi-initiator-utils                    x86_64  6.2.1.13-0.gita65ce4b.el9         rhel-BaseOS     404 k
+ iscsi-initiator-utils-iscsiuio           x86_64  6.2.1.13-0.gita65ce4b.el9         rhel-BaseOS      87 k
+ isns-utils-libs                          x86_64  0.101-5.el9                       rhel-BaseOS     104 k
+ isomd5sum                                x86_64  1:1.2.3-14.el9                    rhel-AppStream   33 k
+ kernel-headers                           x86_64  5.14.0-769.el9                    rhel-AppStream  2.1 M
+ libX11                                   x86_64  1.8.12-2.el9                      rhel-AppStream  653 k
+ libX11-common                            noarch  1.8.12-2.el9                      rhel-AppStream  205 k
+ libX11-xcb                               x86_64  1.8.12-2.el9                      rhel-AppStream   17 k
+ libXau                                   x86_64  1.0.9-8.el9                       rhel-AppStream   34 k
+ libXext                                  x86_64  1.3.4-8.el9                       rhel-AppStream   42 k
+ libXxf86vm                               x86_64  1.1.4-18.el9                      rhel-AppStream   21 k
+ libaio                                   x86_64  0.3.112-1.el9                     rhel-BaseOS      29 k
+ libasyncns                               x86_64  0.8-22.el9                        rhel-AppStream   32 k
+ libblkio                                 x86_64  1.5.0-1.el9                       rhel-AppStream  1.0 M
+ libburn                                  x86_64  1.5.4-5.el9                       rhel-AppStream  174 k
+ libepoxy                                 x86_64  1.5.5-4.el9                       rhel-AppStream  244 k
+ libfdt                                   x86_64  1.6.0-7.el9                       rhel-AppStream   36 k
+ libglvnd                                 x86_64  1:1.3.4-1.el9                     rhel-AppStream  137 k
+ libglvnd-egl                             x86_64  1:1.3.4-1.el9                     rhel-AppStream   39 k
+ libglvnd-glx                             x86_64  1:1.3.4-1.el9                     rhel-AppStream  147 k
+ libisoburn                               x86_64  1.5.4-5.el9_5                     rhel-AppStream  418 k
+ libisofs                                 x86_64  1.5.4-4.el9                       rhel-AppStream  224 k
+ libmpc                                   x86_64  1.2.1-4.el9                       rhel-AppStream   65 k
+ libnbd                                   x86_64  1.20.3-4.el9                      rhel-AppStream  164 k
+ libnet                                   x86_64  1.2-7.el9                         rhel-AppStream   60 k
+ libnvme                                  x86_64  1.16.2-1.el9                      rhel-BaseOS     123 k
+ libogg                                   x86_64  2:1.3.4-6.el9                     rhel-AppStream   36 k
+ libosinfo                                x86_64  1.10.0-1.el9                      rhel-AppStream  323 k
+ libpkgconf                               x86_64  1.7.3-10.el9                      rhel-BaseOS      37 k
+ libpmem                                  x86_64  1.12.1-1.el9                      rhel-AppStream  115 k
+ libpng                                   x86_64  2:1.6.37-17.el9                   rhel-BaseOS     122 k
+ libproxy                                 x86_64  0.4.15-35.el9                     rhel-BaseOS      78 k
+ librados2                                x86_64  2:16.2.4-5.el9                    rhel-AppStream  3.4 M
+ librbd1                                  x86_64  2:16.2.4-5.el9                    rhel-AppStream  3.0 M
+ librdmacm                                x86_64  61.0-3.el9                        rhel-BaseOS      79 k
+ libslirp                                 x86_64  4.4.0-8.el9                       rhel-AppStream   70 k
+ libsndfile                               x86_64  1.0.31-10.el9                     rhel-AppStream  211 k
+ libsoup                                  x86_64  2.72.0-24.el9                     rhel-AppStream  413 k
+ libtpms                                  x86_64  0.9.1-6.20211126git1ff6fe1f43.el9 rhel-AppStream  183 k
+ libvirt-daemon-common                    x86_64  11.10.0-20.el9                    rhel-AppStream  168 k
+ libvirt-daemon-driver-interface          x86_64  11.10.0-20.el9                    rhel-AppStream  234 k
+ libvirt-daemon-driver-network            x86_64  11.10.0-20.el9                    rhel-AppStream  287 k
+ libvirt-daemon-driver-nodedev            x86_64  11.10.0-20.el9                    rhel-AppStream  258 k
+ libvirt-daemon-driver-nwfilter           x86_64  11.10.0-20.el9                    rhel-AppStream  271 k
+ libvirt-daemon-driver-qemu               x86_64  11.10.0-20.el9                    rhel-AppStream  1.0 M
+ libvirt-daemon-driver-secret             x86_64  11.10.0-20.el9                    rhel-AppStream  231 k
+ libvirt-daemon-driver-storage            x86_64  11.10.0-20.el9                    rhel-AppStream   37 k
+ libvirt-daemon-driver-storage-core       x86_64  11.10.0-20.el9                    rhel-AppStream  287 k
+ libvirt-daemon-driver-storage-disk       x86_64  11.10.0-20.el9                    rhel-AppStream   50 k
+ libvirt-daemon-driver-storage-iscsi      x86_64  11.10.0-20.el9                    rhel-AppStream   48 k
+ libvirt-daemon-driver-storage-logical    x86_64  11.10.0-20.el9                    rhel-AppStream   51 k
+ libvirt-daemon-driver-storage-mpath      x86_64  11.10.0-20.el9                    rhel-AppStream   45 k
+ libvirt-daemon-driver-storage-rbd        x86_64  11.10.0-20.el9                    rhel-AppStream   56 k
+ libvirt-daemon-driver-storage-scsi       x86_64  11.10.0-20.el9                    rhel-AppStream   47 k
+ libvirt-daemon-lock                      x86_64  11.10.0-20.el9                    rhel-AppStream   77 k
+ libvirt-daemon-log                       x86_64  11.10.0-20.el9                    rhel-AppStream   82 k
+ libvirt-daemon-plugin-lockd              x86_64  11.10.0-20.el9                    rhel-AppStream   51 k
+ libvirt-daemon-proxy                     x86_64  11.10.0-20.el9                    rhel-AppStream  226 k
+ libvirt-libs                             x86_64  11.10.0-20.el9                    rhel-AppStream  5.5 M
+ libvirt-ssh-proxy                        x86_64  11.10.0-20.el9                    rhel-AppStream   47 k
+ libvorbis                                x86_64  1:1.3.7-5.el9                     rhel-AppStream  197 k
+ libwayland-client                        x86_64  1.21.0-1.el9                      rhel-AppStream   35 k
+ libxcb                                   x86_64  1.13.1-9.el9                      rhel-AppStream  247 k
+ libxcrypt-devel                          x86_64  4.4.18-3.el9                      rhel-AppStream   32 k
+ libxkbcommon                             x86_64  1.0.3-4.el9                       rhel-AppStream  136 k
+ libxshmfence                             x86_64  1.3-10.el9                        rhel-AppStream   14 k
+ libzstd-devel                            x86_64  1.5.5-1.el9                       rhel-AppStream   52 k
+ llvm-filesystem                          x86_64  23.1.3-1.el9                      rhel-AppStream   19 k
+ llvm-libs                                x86_64  23.1.3-1.el9                      rhel-AppStream   60 M
+ lorax-templates-generic                  x86_64  34.9.33-1.el9                     rhel-AppStream   57 k
+ lorax-templates-rhel                     noarch  9.7-3.el9                         rhel-AppStream   48 k
+ lvm2                                     x86_64  9:2.03.33-6.el9_9.1               rhel-BaseOS     1.6 M
+ lvm2-libs                                x86_64  9:2.03.33-6.el9_9.1               rhel-BaseOS     1.0 M
+ lzop                                     x86_64  1.04-8.el9                        rhel-BaseOS      59 k
+ m4                                       x86_64  1.4.19-1.el9                      rhel-AppStream  304 k
+ mailcap                                  noarch  2.1.49-5.el9                      rhel-BaseOS      35 k
+ make                                     x86_64  1:4.3-8.el9                       rhel-BaseOS     541 k
+ mdevctl                                  x86_64  1.3.0-1.el9                       rhel-AppStream  972 k
+ mesa-dri-drivers                         x86_64  26.1.1-1.el9                      rhel-AppStream  9.5 M
+ mesa-filesystem                          x86_64  26.1.1-1.el9                      rhel-AppStream   17 k
+ mesa-libEGL                              x86_64  26.1.1-1.el9                      rhel-AppStream  148 k
+ mesa-libGL                               x86_64  26.1.1-1.el9                      rhel-AppStream  138 k
+ mesa-libgbm                              x86_64  26.1.1-1.el9                      rhel-AppStream   23 k
+ mtools                                   x86_64  4.0.26-5.el9_7                    rhel-BaseOS     227 k
+ nbdkit-basic-filters                     x86_64  1.38.5-12.el9                     rhel-AppStream  339 k
+ nbdkit-basic-plugins                     x86_64  1.38.5-12.el9                     rhel-AppStream  220 k
+ nbdkit-selinux                           noarch  1.38.5-12.el9                     rhel-AppStream   24 k
+ nbdkit-server                            x86_64  1.38.5-12.el9                     rhel-AppStream  130 k
+ ndctl-libs                               x86_64  82-1.el9                          rhel-BaseOS      88 k
+ netavark                                 x86_64  3:1.17.2-3.el9                    rhel-AppStream  3.0 M
+ nspr                                     x86_64  4.39.0-5.el9_6                    rhel-AppStream  134 k
+ nss                                      x86_64  3.124.0-5.el9_6                   rhel-AppStream  729 k
+ nss-softokn                              x86_64  3.124.0-5.el9_6                   rhel-AppStream  414 k
+ nss-softokn-freebl                       x86_64  3.124.0-5.el9_6                   rhel-AppStream  381 k
+ nss-sysinit                              x86_64  3.124.0-5.el9_6                   rhel-AppStream   18 k
+ nss-util                                 x86_64  3.124.0-5.el9_6                   rhel-AppStream   90 k
+ numad                                    x86_64  0.5-50.20251104git.el9            rhel-BaseOS      44 k
+ openssl-devel                            x86_64  1:3.5.9-2.el9_9                   rhel-AppStream  4.8 M
+ opus                                     x86_64  1.3.1-10.el9                      rhel-AppStream  201 k
+ osbuild-composer-core                    x86_64  176-1.el9                         rhel-AppStream   15 M
+ osbuild-composer-worker                  x86_64  176-1.el9                         rhel-AppStream   32 M
+ osbuild-depsolve-dnf                     x86_64  196-1.el9                         rhel-AppStream   18 k
+ osbuild-initrd                           x86_64  196-1.el9                         rhel-AppStream  686 k
+ osbuild-luks2                            x86_64  196-1.el9                         rhel-AppStream   20 k
+ osbuild-lvm2                             x86_64  196-1.el9                         rhel-AppStream   20 k
+ osbuild-ostree                           x86_64  196-1.el9                         rhel-AppStream   49 k
+ osbuild-selinux                          x86_64  196-1.el9                         rhel-AppStream   33 k
+ osinfo-db                                noarch  20260812-1.el9                    rhel-AppStream  595 k
+ osinfo-db-tools                          x86_64  1.10.0-1.el9                      rhel-AppStream   78 k
+ ostree                                   x86_64  2026.7-2.el9                      rhel-AppStream  331 k
+ ostree-libs                              x86_64  2026.7-2.el9                      rhel-AppStream  497 k
+ passt                                    x86_64  0^20260728.gf8df3f1-1.el9         rhel-AppStream  326 k
+ passt-selinux                            noarch  0^20260728.gf8df3f1-1.el9         rhel-AppStream   32 k
+ pbzip2                                   x86_64  1.1.13-6.el9                      rhel-AppStream   56 k
+ pixman                                   x86_64  0.40.0-6.el9                      rhel-AppStream  271 k
+ pkgconf                                  x86_64  1.7.3-10.el9                      rhel-BaseOS      45 k
+ pkgconf-m4                               noarch  1.7.3-10.el9                      rhel-BaseOS      16 k
+ pkgconf-pkg-config                       x86_64  1.7.3-10.el9                      rhel-BaseOS      12 k
+ policycoreutils-python-utils             noarch  3.6-9.el9                         rhel-AppStream   83 k
+ polkit                                   x86_64  0.117-16.el9                      rhel-BaseOS     161 k
+ protobuf-c                               x86_64  1.3.3-13.el9                      rhel-BaseOS      37 k
+ pulseaudio-libs                          x86_64  15.0-3.el9                        rhel-AppStream  679 k
+ python3-argcomplete                      noarch  1.12.0-5.el9                      rhel-AppStream   71 k
+ python3-cffi                             x86_64  1.14.5-5.el9                      rhel-BaseOS     257 k
+ python3-cryptography                     x86_64  36.0.1-5.el9                      rhel-BaseOS     1.2 M
+ python3-kickstart                        noarch  3.32.16-1.el9                     rhel-AppStream  558 k
+ python3-libvirt                          x86_64  11.10.0-2.el9                     rhel-AppStream  354 k
+ python3-mako                             noarch  1.1.4-6.el9                       rhel-AppStream  176 k
+ python3-osbuild                          x86_64  196-1.el9                         rhel-AppStream  370 k
+ python3-packaging                        noarch  20.9-5.el9                        rhel-AppStream   81 k
+ python3-ply                              noarch  3.11-14.el9                       rhel-BaseOS     111 k
+ python3-pycdlib                          noarch  1.11.0-5.el9                      rhel-AppStream  252 k
+ python3-pycparser                        noarch  2.20-6.el9                        rhel-BaseOS     139 k
+ python3-pyparsing                        noarch  2.4.7-9.el9                       rhel-BaseOS     154 k
+ python3-resolvelib                       noarch  0.5.4-5.el9                       rhel-AppStream   38 k
+ python3-tomli                            noarch  2.0.1-5.el9                       rhel-AppStream   37 k
+ qemu-kvm-audio-pa                        x86_64  17:10.1.0-26.el9                  rhel-AppStream   77 k
+ qemu-kvm-block-blkio                     x86_64  17:10.1.0-26.el9                  rhel-AppStream   80 k
+ qemu-kvm-block-rbd                       x86_64  17:10.1.0-26.el9                  rhel-AppStream   83 k
+ qemu-kvm-common                          x86_64  17:10.1.0-26.el9                  rhel-AppStream  703 k
+ qemu-kvm-core                            x86_64  17:10.1.0-26.el9                  rhel-AppStream  5.1 M
+ qemu-kvm-device-display-virtio-gpu       x86_64  17:10.1.0-26.el9                  rhel-AppStream   90 k
+ qemu-kvm-device-display-virtio-gpu-pci   x86_64  17:10.1.0-26.el9                  rhel-AppStream   72 k
+ qemu-kvm-device-display-virtio-vga       x86_64  17:10.1.0-26.el9                  rhel-AppStream   74 k
+ qemu-kvm-device-usb-host                 x86_64  17:10.1.0-26.el9                  rhel-AppStream   86 k
+ qemu-kvm-device-usb-redirect             x86_64  17:10.1.0-26.el9                  rhel-AppStream   92 k
+ qemu-kvm-docs                            x86_64  17:10.1.0-26.el9                  rhel-AppStream  1.4 M
+ qemu-kvm-tools                           x86_64  17:10.1.0-26.el9                  rhel-AppStream  591 k
+ qemu-kvm-ui-egl-headless                 x86_64  17:10.1.0-26.el9                  rhel-AppStream   73 k
+ qemu-kvm-ui-opengl                       x86_64  17:10.1.0-26.el9                  rhel-AppStream   81 k
+ qemu-pr-helper                           x86_64  17:10.1.0-26.el9                  rhel-AppStream  508 k
+ redhat-logos-httpd                       noarch  90.6-1.el9                        rhel-AppStream   15 k
+ rpm-ostree                               x86_64  2026.1-5.el9                      rhel-AppStream  4.5 M
+ rpm-ostree-libs                          x86_64  2026.1-5.el9                      rhel-AppStream   29 k
+ scrub                                    x86_64  2.6.1-4.el9                       rhel-AppStream   47 k
+ seabios-bin                              noarch  1.16.3-6.el9                      rhel-AppStream  106 k
+ seavgabios-bin                           noarch  1.16.3-6.el9                      rhel-AppStream   40 k
+ shadow-utils-subid                       x86_64  2:4.9-17.el9                      rhel-BaseOS      91 k
+ skopeo                                   x86_64  3:1.22.2-5.el9                    rhel-AppStream  8.2 M
+ slirp4netns                              x86_64  1.3.4-1.el9                       rhel-AppStream   52 k
+ spirv-tools-libs                         x86_64  2026.1-1.el9                      rhel-AppStream  1.6 M
+ sshpass                                  x86_64  1.09-4.el9                        rhel-AppStream   30 k
+ swtpm                                    x86_64  0.8.0-2.el9_4                     rhel-AppStream   46 k
+ swtpm-libs                               x86_64  0.8.0-2.el9_4                     rhel-AppStream   52 k
+ swtpm-tools                              x86_64  0.8.0-2.el9_4                     rhel-AppStream  125 k
+ syslinux                                 x86_64  6.04-0.24.el9                     rhel-BaseOS     579 k
+ syslinux-nonlinux                        noarch  6.04-0.24.el9                     rhel-BaseOS     606 k
+ systemd-container                        x86_64  252-79.el9_9.1                    rhel-BaseOS     561 k
+ systemtap-runtime                        x86_64  5.6-3.el9                         rhel-AppStream  500 k
+ tbb                                      x86_64  2020.3-9.el9                      rhel-AppStream  172 k
+ unbound-libs                             x86_64  1.26.1-1.el9_9                    rhel-BaseOS     604 k
+ unzip                                    x86_64  6.0-60.el9                        rhel-BaseOS     182 k
+ usbredir                                 x86_64  0.13.0-2.el9                      rhel-AppStream   53 k
+ virt-manager-common                      noarch  5.1.0-1.el9                       rhel-AppStream  1.2 M
+ virtiofsd                                x86_64  1.13.3-1.el9                      rhel-AppStream  1.0 M
+ webkit2gtk3-jsc                          x86_64  2.54.3-1.el9_9                    rhel-AppStream  9.1 M
+ xkeyboard-config                         noarch  2.33-2.el9                        rhel-AppStream  866 k
+ xorriso                                  x86_64  1.5.4-5.el9_5                     rhel-AppStream  321 k
+ xz-devel                                 x86_64  5.2.5-10.el9                      rhel-AppStream   62 k
+ xz-lzma-compat                           x86_64  5.2.5-10.el9                      rhel-AppStream   33 k
+ zip                                      x86_64  3.0-35.el9                        rhel-BaseOS     270 k
+ zlib-devel                               x86_64  1.2.11-40.el9                     rhel-AppStream   47 k
+ zstd                                     x86_64  1.5.5-1.el9                       rhel-BaseOS     468 k
+Installing weak dependencies:
+ abattis-cantarell-fonts                  noarch  0.301-4.el9                       rhel-AppStream  368 k
+ apr-util-openssl                         x86_64  1.6.1-23.el9_8.1                  rhel-AppStream   21 k
+ bootupd                                  x86_64  0.2.35-2.el9                      rhel-AppStream  1.3 M
+ criu                                     x86_64  3.19-6.el9                        rhel-AppStream  568 k
+ criu-libs                                x86_64  3.19-6.el9                        rhel-AppStream   37 k
+ kernel-devel                             x86_64  5.14.0-769.el9                    rhel-AppStream   21 M
+ libproxy-webkitgtk4                      x86_64  0.4.15-35.el9                     rhel-AppStream   22 k
+ mod_http2                                x86_64  2.0.26-8.el9                      rhel-AppStream  170 k
+ mod_lua                                  x86_64  2.4.62-17.el9_9                   rhel-AppStream   66 k
+ nbdkit                                   x86_64  1.38.5-12.el9                     rhel-AppStream  5.7 k
+ nbdkit-curl-plugin                       x86_64  1.38.5-12.el9                     rhel-AppStream   40 k
+ nbdkit-ssh-plugin                        x86_64  1.38.5-12.el9                     rhel-AppStream   29 k
+ nmap-ncat                                x86_64  3:7.92-5.el9                      rhel-AppStream  231 k
+ polkit-pkla-compat                       x86_64  0.1-21.el9                        rhel-BaseOS      51 k
+ systemtap-client                         x86_64  5.6-3.el9                         rhel-AppStream  4.3 M
+ systemtap-devel                          x86_64  5.6-3.el9                         rhel-AppStream  2.6 M
+
+Transaction Summary
+=========================================================================================================
+Install  267 Packages
+
+Total download size: 336 M
+Installed size: 1.3 G
+Downloading Packages:
+(1/267): avahi-libs-0.8-24.el9.x86_64.rpm       600 kB/s |  73 kB     00:00    
+(2/267): bubblewrap-0.6.3-1.el9_9.1.x86_64.rpm  526 kB/s |  66 kB     00:00    
+(3/267): bzip2-1.0.8-11.el9.x86_64.rpm          2.5 MB/s |  62 kB     00:00    
+(4/267): cyrus-sasl-gssapi-2.1.27-22.el9.x86_64 1.1 MB/s |  25 kB     00:00    
+(5/267): daxctl-libs-82-1.el9.x86_64.rpm        1.5 MB/s |  41 kB     00:00    
+(6/267): adobe-source-code-pro-fonts-2.030.1.05 3.9 MB/s | 836 kB     00:00    
+(7/267): cryptsetup-2.8.8-1.el9.x86_64.rpm      3.9 MB/s | 365 kB     00:00    
+(8/267): device-mapper-event-1.02.207-6.el9_9.1 1.7 MB/s |  40 kB     00:00    
+(9/267): device-mapper-event-libs-1.02.207-6.el 1.4 MB/s |  37 kB     00:00    
+(10/267): device-mapper-multipath-libs-0.8.7-48  10 MB/s | 296 kB     00:00    
+(11/267): dosfstools-4.2-3.el9.x86_64.rpm       5.5 MB/s | 160 kB     00:00    
+(12/267): fonts-filesystem-2.0.5-7.el9.1.noarch 459 kB/s |  11 kB     00:00    
+(13/267): fuse-2.9.9-17.el9.x86_64.rpm          3.3 MB/s |  84 kB     00:00    
+(14/267): fuse-common-3.10.2-9.el9.x86_64.rpm   347 kB/s | 8.5 kB     00:00    
+(15/267): device-mapper-persistent-data-1.1.0-1  12 MB/s | 1.1 MB     00:00    
+(16/267): glib-networking-2.68.3-3.el9_9.1.x86_ 7.2 MB/s | 190 kB     00:00    
+(17/267): gsettings-desktop-schemas-40.0-8.el9.  14 MB/s | 682 kB     00:00    
+(18/267): iscsi-initiator-utils-6.2.1.13-0.gita  11 MB/s | 404 kB     00:00    
+(19/267): iscsi-initiator-utils-iscsiuio-6.2.1. 2.4 MB/s |  87 kB     00:00    
+(20/267): isns-utils-libs-0.101-5.el9.x86_64.rp 4.1 MB/s | 104 kB     00:00    
+(21/267): libaio-0.3.112-1.el9.x86_64.rpm       1.2 MB/s |  29 kB     00:00    
+(22/267): libnvme-1.16.2-1.el9.x86_64.rpm       4.7 MB/s | 123 kB     00:00    
+(23/267): libpkgconf-1.7.3-10.el9.x86_64.rpm    1.5 MB/s |  37 kB     00:00    
+(24/267): libpng-1.6.37-17.el9.x86_64.rpm       4.9 MB/s | 122 kB     00:00    
+(25/267): libproxy-0.4.15-35.el9.x86_64.rpm     3.1 MB/s |  78 kB     00:00    
+(26/267): librdmacm-61.0-3.el9.x86_64.rpm       3.2 MB/s |  79 kB     00:00    
+(27/267): lzop-1.04-8.el9.x86_64.rpm            2.3 MB/s |  59 kB     00:00    
+(28/267): lvm2-2.03.33-6.el9_9.1.x86_64.rpm      31 MB/s | 1.6 MB     00:00    
+(29/267): lvm2-libs-2.03.33-6.el9_9.1.x86_64.rp  20 MB/s | 1.0 MB     00:00    
+(30/267): mailcap-2.1.49-5.el9.noarch.rpm       1.4 MB/s |  35 kB     00:00    
+(31/267): make-4.3-8.el9.x86_64.rpm              19 MB/s | 541 kB     00:00    
+(32/267): mtools-4.0.26-5.el9_7.x86_64.rpm      8.2 MB/s | 227 kB     00:00    
+(33/267): ndctl-libs-82-1.el9.x86_64.rpm        2.8 MB/s |  88 kB     00:00    
+(34/267): numad-0.5-50.20251104git.el9.x86_64.r 1.8 MB/s |  44 kB     00:00    
+(35/267): pkgconf-1.7.3-10.el9.x86_64.rpm       1.8 MB/s |  45 kB     00:00    
+(36/267): pkgconf-m4-1.7.3-10.el9.noarch.rpm    664 kB/s |  16 kB     00:00    
+(37/267): pkgconf-pkg-config-1.7.3-10.el9.x86_6 521 kB/s |  12 kB     00:00    
+(38/267): polkit-0.117-16.el9.x86_64.rpm        6.1 MB/s | 161 kB     00:00    
+(39/267): polkit-pkla-compat-0.1-21.el9.x86_64. 2.1 MB/s |  51 kB     00:00    
+(40/267): protobuf-c-1.3.3-13.el9.x86_64.rpm    1.5 MB/s |  37 kB     00:00    
+(41/267): python3-cffi-1.14.5-5.el9.x86_64.rpm  9.1 MB/s | 257 kB     00:00    
+(42/267): python3-cryptography-36.0.1-5.el9.x86  37 MB/s | 1.2 MB     00:00    
+(43/267): python3-ply-3.11-14.el9.noarch.rpm    3.2 MB/s | 111 kB     00:00    
+(44/267): python3-pycparser-2.20-6.el9.noarch.r 5.3 MB/s | 139 kB     00:00    
+(45/267): python3-pyparsing-2.4.7-9.el9.noarch. 6.0 MB/s | 154 kB     00:00    
+(46/267): shadow-utils-subid-4.9-17.el9.x86_64. 3.6 MB/s |  91 kB     00:00    
+(47/267): syslinux-6.04-0.24.el9.x86_64.rpm      19 MB/s | 579 kB     00:00    
+(48/267): syslinux-nonlinux-6.04-0.24.el9.noarc  20 MB/s | 606 kB     00:00    
+(49/267): unbound-libs-1.26.1-1.el9_9.x86_64.rp  19 MB/s | 604 kB     00:00    
+(50/267): systemd-container-252-79.el9_9.1.x86_  12 MB/s | 561 kB     00:00    
+(51/267): unzip-6.0-60.el9.x86_64.rpm           6.9 MB/s | 182 kB     00:00    
+(52/267): zip-3.0-35.el9.x86_64.rpm             9.8 MB/s | 270 kB     00:00    
+(53/267): zstd-1.5.5-1.el9.x86_64.rpm            16 MB/s | 468 kB     00:00    
+(54/267): aardvark-dns-1.17.1-1.el9.x86_64.rpm   27 MB/s | 866 kB     00:00    
+(55/267): abattis-cantarell-fonts-0.301-4.el9.n  12 MB/s | 368 kB     00:00    
+(56/267): apr-1.7.0-12.el9_3.x86_64.rpm         4.9 MB/s | 126 kB     00:00    
+(57/267): apr-util-1.6.1-23.el9_8.1.x86_64.rpm  3.2 MB/s | 101 kB     00:00    
+(58/267): ansible-core-2.14.18-6.el9.x86_64.rpm  37 MB/s | 2.6 MB     00:00    
+(59/267): apr-util-bdb-1.6.1-23.el9_8.1.x86_64. 462 kB/s |  18 kB     00:00    
+(60/267): apr-util-openssl-1.6.1-23.el9_8.1.x86 679 kB/s |  21 kB     00:00    
+(61/267): bison-3.7.4-5.el9.x86_64.rpm           29 MB/s | 947 kB     00:00    
+(62/267): boost-filesystem-1.75.0-14.el9.x86_64 1.9 MB/s |  62 kB     00:00    
+(63/267): boost-iostreams-1.75.0-14.el9.x86_64. 1.6 MB/s |  43 kB     00:00    
+(64/267): boost-system-1.75.0-14.el9.x86_64.rpm 756 kB/s |  18 kB     00:00    
+(65/267): boost-thread-1.75.0-14.el9.x86_64.rpm 2.4 MB/s |  60 kB     00:00    
+(66/267): capstone-4.0.2-13.el9_8.x86_64.rpm     23 MB/s | 762 kB     00:00    
+(67/267): composefs-1.0.8-1.el9.x86_64.rpm      2.1 MB/s |  68 kB     00:00    
+(68/267): composefs-libs-1.0.8-1.el9.x86_64.rpm 2.2 MB/s |  57 kB     00:00    
+(69/267): bootupd-0.2.35-2.el9.x86_64.rpm        13 MB/s | 1.3 MB     00:00    
+(70/267): bootc-1.17.5-1.el9.x86_64.rpm          57 MB/s | 7.4 MB     00:00    
+(71/267): conmon-2.2.1-2.el9.x86_64.rpm         2.2 MB/s |  54 kB     00:00    
+(72/267): container-selinux-2.250.0-1.el9.noarc 2.8 MB/s |  67 kB     00:00    
+(73/267): containers-common-5.8-2.el9.x86_64.rp 6.6 MB/s | 171 kB     00:00    
+(74/267): criu-libs-3.19-6.el9.x86_64.rpm       1.4 MB/s |  37 kB     00:00    
+(75/267): crun-1.29.1-1.el9.x86_64.rpm          9.6 MB/s | 270 kB     00:00    
+(76/267): criu-3.19-6.el9.x86_64.rpm            7.2 MB/s | 568 kB     00:00    
+(77/267): cpp-11.5.0-17.el9_9.x86_64.rpm         65 MB/s |  11 MB     00:00    
+(78/267): dyninst-13.0.0-1.el9.x86_64.rpm        26 MB/s | 3.7 MB     00:00    
+(79/267): elfutils-devel-0.197-1.el9.x86_64.rpm 2.6 MB/s |  58 kB     00:00    
+(80/267): edk2-ovmf-20241117-10.el9.noarch.rpm   58 MB/s | 6.1 MB     00:00    
+(81/267): elfutils-libelf-devel-0.197-1.el9.x86 5.2 MB/s | 133 kB     00:00    
+(82/267): flac-libs-1.3.3-10.el9_2.1.x86_64.rpm 8.3 MB/s | 221 kB     00:00    
+(83/267): flex-2.6.4-9.el9.x86_64.rpm            11 MB/s | 318 kB     00:00    
+(84/267): fuse-overlayfs-1.17-1.el9.x86_64.rpm  3.1 MB/s |  74 kB     00:00    
+(85/267): fuse3-3.10.2-9.el9.x86_64.rpm         2.5 MB/s |  57 kB     00:00    
+(86/267): fuse3-libs-3.10.2-9.el9.x86_64.rpm    3.8 MB/s |  93 kB     00:00    
+(87/267): glibc-devel-2.34-290.el9_9.x86_64.rpm 1.9 MB/s |  46 kB     00:00    
+(88/267): glibc-headers-2.34-290.el9_9.x86_64.r  17 MB/s | 554 kB     00:00    
+(89/267): gnutls-dane-3.8.10-9.el9_8.x86_64.rpm 1.1 MB/s |  26 kB     00:00    
+(90/267): gnutls-utils-3.8.10-9.el9_8.x86_64.rp  11 MB/s | 299 kB     00:00    
+(91/267): dnsmasq-2.85-21.el9_9.x86_64.rpm      852 kB/s | 334 kB     00:00    
+(92/267): gsm-1.0.19-6.el9.x86_64.rpm           1.5 MB/s |  36 kB     00:00    
+(93/267): httpd-2.4.62-17.el9_9.x86_64.rpm      2.0 MB/s |  55 kB     00:00    
+(94/267): httpd-filesystem-2.4.62-17.el9_9.noar 727 kB/s |  19 kB     00:00    
+(95/267): httpd-core-2.4.62-17.el9_9.x86_64.rpm  27 MB/s | 1.5 MB     00:00    
+(96/267): httpd-tools-2.4.62-17.el9_9.x86_64.rp 2.9 MB/s |  89 kB     00:00    
+(97/267): ipxe-roms-qemu-20200823-9.git4bd064de  22 MB/s | 680 kB     00:00    
+(98/267): isomd5sum-1.2.3-14.el9.x86_64.rpm     1.2 MB/s |  33 kB     00:00    
+(99/267): kernel-headers-5.14.0-769.el9.x86_64.  25 MB/s | 2.1 MB     00:00    
+(100/267): libX11-1.8.12-2.el9.x86_64.rpm        21 MB/s | 653 kB     00:00    
+(101/267): libX11-common-1.8.12-2.el9.noarch.rp 6.8 MB/s | 205 kB     00:00    
+(102/267): libX11-xcb-1.8.12-2.el9.x86_64.rpm   606 kB/s |  17 kB     00:00    
+(103/267): libXau-1.0.9-8.el9.x86_64.rpm        1.3 MB/s |  34 kB     00:00    
+(104/267): libXext-1.3.4-8.el9.x86_64.rpm       1.7 MB/s |  42 kB     00:00    
+(105/267): libXxf86vm-1.1.4-18.el9.x86_64.rpm   792 kB/s |  21 kB     00:00    
+(106/267): libasyncns-0.8-22.el9.x86_64.rpm     1.3 MB/s |  32 kB     00:00    
+(107/267): libblkio-1.5.0-1.el9.x86_64.rpm       25 MB/s | 1.0 MB     00:00    
+(108/267): libburn-1.5.4-5.el9.x86_64.rpm       4.9 MB/s | 174 kB     00:00    
+(109/267): libepoxy-1.5.5-4.el9.x86_64.rpm      8.1 MB/s | 244 kB     00:00    
+(110/267): libfdt-1.6.0-7.el9.x86_64.rpm        1.3 MB/s |  36 kB     00:00    
+(111/267): libglvnd-1.3.4-1.el9.x86_64.rpm      4.6 MB/s | 137 kB     00:00    
+(112/267): libglvnd-egl-1.3.4-1.el9.x86_64.rpm  1.6 MB/s |  39 kB     00:00    
+(113/267): libglvnd-glx-1.3.4-1.el9.x86_64.rpm  5.5 MB/s | 147 kB     00:00    
+(114/267): kernel-devel-5.14.0-769.el9.x86_64.r  38 MB/s |  21 MB     00:00    
+(115/267): libisoburn-1.5.4-5.el9_5.x86_64.rpm  7.4 MB/s | 418 kB     00:00    
+(116/267): libmpc-1.2.1-4.el9.x86_64.rpm        2.7 MB/s |  65 kB     00:00    
+(117/267): libisofs-1.5.4-4.el9.x86_64.rpm      6.8 MB/s | 224 kB     00:00    
+(118/267): libnbd-1.20.3-4.el9.x86_64.rpm       6.6 MB/s | 164 kB     00:00    
+(119/267): libnet-1.2-7.el9.x86_64.rpm          2.6 MB/s |  60 kB     00:00    
+(120/267): libogg-1.3.4-6.el9.x86_64.rpm        1.6 MB/s |  36 kB     00:00    
+(121/267): libosinfo-1.10.0-1.el9.x86_64.rpm     13 MB/s | 323 kB     00:00    
+(122/267): libpmem-1.12.1-1.el9.x86_64.rpm      4.7 MB/s | 115 kB     00:00    
+(123/267): libproxy-webkitgtk4-0.4.15-35.el9.x8 1.0 MB/s |  22 kB     00:00    
+(124/267): librados2-16.2.4-5.el9.x86_64.rpm     45 MB/s | 3.4 MB     00:00    
+(125/267): gcc-11.5.0-17.el9_9.x86_64.rpm        32 MB/s |  32 MB     00:01    
+(126/267): libslirp-4.4.0-8.el9.x86_64.rpm      1.3 MB/s |  70 kB     00:00    
+(127/267): librbd1-16.2.4-5.el9.x86_64.rpm       21 MB/s | 3.0 MB     00:00    
+(128/267): libsndfile-1.0.31-10.el9.x86_64.rpm  8.7 MB/s | 211 kB     00:00    
+(129/267): libsoup-2.72.0-24.el9.x86_64.rpm      16 MB/s | 413 kB     00:00    
+(130/267): libtpms-0.9.1-6.20211126git1ff6fe1f4 7.3 MB/s | 183 kB     00:00    
+(131/267): libvirt-client-11.10.0-20.el9.x86_64  13 MB/s | 474 kB     00:00    
+(132/267): libvirt-daemon-11.10.0-20.el9.x86_64 6.3 MB/s | 229 kB     00:00    
+(133/267): libvirt-daemon-common-11.10.0-20.el9 5.2 MB/s | 168 kB     00:00    
+(134/267): libvirt-daemon-driver-interface-11.1 6.9 MB/s | 234 kB     00:00    
+(135/267): libvirt-daemon-driver-network-11.10. 8.3 MB/s | 287 kB     00:00    
+(136/267): libvirt-daemon-driver-nodedev-11.10. 7.4 MB/s | 258 kB     00:00    
+(137/267): libvirt-daemon-driver-nwfilter-11.10 8.3 MB/s | 271 kB     00:00    
+(138/267): libvirt-daemon-driver-qemu-11.10.0-2  23 MB/s | 1.0 MB     00:00    
+(139/267): libvirt-daemon-driver-secret-11.10.0 5.5 MB/s | 231 kB     00:00    
+(140/267): libvirt-daemon-driver-storage-11.10. 1.2 MB/s |  37 kB     00:00    
+(141/267): libvirt-daemon-driver-storage-core-1 8.7 MB/s | 287 kB     00:00    
+(142/267): libvirt-daemon-driver-storage-iscsi- 1.8 MB/s |  48 kB     00:00    
+(143/267): libvirt-daemon-driver-storage-disk-1 1.8 MB/s |  50 kB     00:00    
+(144/267): libvirt-daemon-driver-storage-logica 1.8 MB/s |  51 kB     00:00    
+(145/267): libvirt-daemon-driver-storage-mpath- 1.7 MB/s |  45 kB     00:00    
+(146/267): libvirt-daemon-driver-storage-rbd-11 1.9 MB/s |  56 kB     00:00    
+(147/267): libvirt-daemon-driver-storage-scsi-1 1.6 MB/s |  47 kB     00:00    
+(148/267): libvirt-daemon-kvm-11.10.0-20.el9.x8 1.3 MB/s |  37 kB     00:00    
+(149/267): libvirt-daemon-lock-11.10.0-20.el9.x 2.7 MB/s |  77 kB     00:00    
+(150/267): libvirt-daemon-log-11.10.0-20.el9.x8 2.8 MB/s |  82 kB     00:00    
+(151/267): libvirt-daemon-plugin-lockd-11.10.0- 1.8 MB/s |  51 kB     00:00    
+(152/267): libvirt-daemon-proxy-11.10.0-20.el9. 6.8 MB/s | 226 kB     00:00    
+(153/267): libvirt-ssh-proxy-11.10.0-20.el9.x86 1.7 MB/s |  47 kB     00:00    
+(154/267): libvorbis-1.3.7-5.el9.x86_64.rpm     8.0 MB/s | 197 kB     00:00    
+(155/267): libwayland-client-1.21.0-1.el9.x86_6 1.5 MB/s |  35 kB     00:00    
+(156/267): libxcb-1.13.1-9.el9.x86_64.rpm       9.7 MB/s | 247 kB     00:00    
+(157/267): libxcrypt-devel-4.4.18-3.el9.x86_64. 1.5 MB/s |  32 kB     00:00    
+(158/267): libxkbcommon-1.0.3-4.el9.x86_64.rpm  5.4 MB/s | 136 kB     00:00    
+(159/267): libxshmfence-1.3-10.el9.x86_64.rpm   642 kB/s |  14 kB     00:00    
+(160/267): libzstd-devel-1.5.5-1.el9.x86_64.rpm 2.2 MB/s |  52 kB     00:00    
+(161/267): libvirt-libs-11.10.0-20.el9.x86_64.r  45 MB/s | 5.5 MB     00:00    
+(162/267): llvm-filesystem-23.1.3-1.el9.x86_64. 701 kB/s |  19 kB     00:00    
+(163/267): lorax-templates-generic-34.9.33-1.el 2.0 MB/s |  57 kB     00:00    
+(164/267): lorax-34.9.33-1.el9.x86_64.rpm       5.7 MB/s | 194 kB     00:00    
+(165/267): lorax-templates-rhel-9.7-3.el9.noarc 1.8 MB/s |  48 kB     00:00    
+(166/267): m4-1.4.19-1.el9.x86_64.rpm            11 MB/s | 304 kB     00:00    
+(167/267): mdevctl-1.3.0-1.el9.x86_64.rpm        19 MB/s | 972 kB     00:00    
+(168/267): mesa-filesystem-26.1.1-1.el9.x86_64. 810 kB/s |  17 kB     00:00    
+(169/267): mesa-libEGL-26.1.1-1.el9.x86_64.rpm  6.1 MB/s | 148 kB     00:00    
+(170/267): mesa-libGL-26.1.1-1.el9.x86_64.rpm   5.7 MB/s | 138 kB     00:00    
+(171/267): mesa-libgbm-26.1.1-1.el9.x86_64.rpm  1.0 MB/s |  23 kB     00:00    
+(172/267): mod_http2-2.0.26-8.el9.x86_64.rpm    5.0 MB/s | 170 kB     00:00    
+(173/267): mod_lua-2.4.62-17.el9_9.x86_64.rpm   2.3 MB/s |  66 kB     00:00    
+(174/267): nbdkit-1.38.5-12.el9.x86_64.rpm      261 kB/s | 5.7 kB     00:00    
+(175/267): mesa-dri-drivers-26.1.1-1.el9.x86_64  40 MB/s | 9.5 MB     00:00    
+(176/267): nbdkit-basic-filters-1.38.5-12.el9.x  13 MB/s | 339 kB     00:00    
+(177/267): nbdkit-basic-plugins-1.38.5-12.el9.x 7.8 MB/s | 220 kB     00:00    
+(178/267): nbdkit-curl-plugin-1.38.5-12.el9.x86 1.8 MB/s |  40 kB     00:00    
+(179/267): nbdkit-selinux-1.38.5-12.el9.noarch. 1.0 MB/s |  24 kB     00:00    
+(180/267): nbdkit-server-1.38.5-12.el9.x86_64.r 5.4 MB/s | 130 kB     00:00    
+(181/267): nbdkit-ssh-plugin-1.38.5-12.el9.x86_ 1.3 MB/s |  29 kB     00:00    
+(182/267): nmap-ncat-7.92-5.el9.x86_64.rpm      9.2 MB/s | 231 kB     00:00    
+(183/267): nspr-4.39.0-5.el9_6.x86_64.rpm       5.5 MB/s | 134 kB     00:00    
+(184/267): nss-3.124.0-5.el9_6.x86_64.rpm        24 MB/s | 729 kB     00:00    
+(185/267): nss-softokn-3.124.0-5.el9_6.x86_64.r  14 MB/s | 414 kB     00:00    
+(186/267): netavark-1.17.2-3.el9.x86_64.rpm      22 MB/s | 3.0 MB     00:00    
+(187/267): nss-softokn-freebl-3.124.0-5.el9_6.x  15 MB/s | 381 kB     00:00    
+(188/267): nss-sysinit-3.124.0-5.el9_6.x86_64.r 853 kB/s |  18 kB     00:00    
+(189/267): nss-util-3.124.0-5.el9_6.x86_64.rpm  3.8 MB/s |  90 kB     00:00    
+(190/267): opus-1.3.1-10.el9.x86_64.rpm         8.1 MB/s | 201 kB     00:00    
+(191/267): osbuild-196-1.el9.x86_64.rpm         9.8 MB/s | 325 kB     00:00    
+(192/267): osbuild-composer-176-1.el9.x86_64.rp 1.0 MB/s |  27 kB     00:00    
+(193/267): openssl-devel-3.5.9-2.el9_9.x86_64.r  22 MB/s | 4.8 MB     00:00    
+(194/267): osbuild-composer-core-176-1.el9.x86_  37 MB/s |  15 MB     00:00    
+(195/267): osbuild-depsolve-dnf-196-1.el9.x86_6 548 kB/s |  18 kB     00:00    
+(196/267): osbuild-initrd-196-1.el9.x86_64.rpm   16 MB/s | 686 kB     00:00    
+(197/267): osbuild-luks2-196-1.el9.x86_64.rpm   649 kB/s |  20 kB     00:00    
+(198/267): osbuild-lvm2-196-1.el9.x86_64.rpm    664 kB/s |  20 kB     00:00    
+(199/267): osbuild-ostree-196-1.el9.x86_64.rpm  1.7 MB/s |  49 kB     00:00    
+(200/267): osbuild-selinux-196-1.el9.x86_64.rpm 1.1 MB/s |  33 kB     00:00    
+(201/267): osinfo-db-20260812-1.el9.noarch.rpm   18 MB/s | 595 kB     00:00    
+(202/267): osinfo-db-tools-1.10.0-1.el9.x86_64. 3.0 MB/s |  78 kB     00:00    
+(203/267): ostree-2026.7-2.el9.x86_64.rpm       7.9 MB/s | 331 kB     00:00    
+(204/267): ostree-libs-2026.7-2.el9.x86_64.rpm  5.9 MB/s | 497 kB     00:00    
+(205/267): passt-0^20260728.gf8df3f1-1.el9.x86_  11 MB/s | 326 kB     00:00    
+(206/267): passt-selinux-0^20260728.gf8df3f1-1. 1.3 MB/s |  32 kB     00:00    
+(207/267): pbzip2-1.1.13-6.el9.x86_64.rpm       2.0 MB/s |  56 kB     00:00    
+(208/267): pixman-0.40.0-6.el9.x86_64.rpm       9.2 MB/s | 271 kB     00:00    
+(209/267): podman-5.8.5-5.el9_9.x86_64.rpm       29 MB/s |  17 MB     00:00    
+(210/267): policycoreutils-python-utils-3.6-9.e 2.9 MB/s |  83 kB     00:00    
+(211/267): llvm-libs-23.1.3-1.el9.x86_64.rpm     27 MB/s |  60 MB     00:02    
+(212/267): pulseaudio-libs-15.0-3.el9.x86_64.rp 5.4 MB/s | 679 kB     00:00    
+(213/267): python3-argcomplete-1.12.0-5.el9.noa 2.6 MB/s |  71 kB     00:00    
+(214/267): python3-libvirt-11.10.0-2.el9.x86_64  12 MB/s | 354 kB     00:00    
+(215/267): python3-kickstart-3.32.16-1.el9.noar 9.8 MB/s | 558 kB     00:00    
+(216/267): python3-mako-1.1.4-6.el9.noarch.rpm  4.7 MB/s | 176 kB     00:00    
+(217/267): python3-osbuild-196-1.el9.x86_64.rpm 9.2 MB/s | 370 kB     00:00    
+(218/267): python3-packaging-20.9-5.el9.noarch. 2.9 MB/s |  81 kB     00:00    
+(219/267): osbuild-composer-worker-176-1.el9.x8  19 MB/s |  32 MB     00:01    
+(220/267): python3-resolvelib-0.5.4-5.el9.noarc 723 kB/s |  38 kB     00:00    
+(221/267): python3-pycdlib-1.11.0-5.el9.noarch. 3.2 MB/s | 252 kB     00:00    
+(222/267): python3-tomli-2.0.1-5.el9.noarch.rpm 1.2 MB/s |  37 kB     00:00    
+(223/267): qemu-kvm-10.1.0-26.el9.x86_64.rpm    1.8 MB/s |  65 kB     00:00    
+(224/267): qemu-kvm-audio-pa-10.1.0-26.el9.x86_ 2.1 MB/s |  77 kB     00:00    
+(225/267): qemu-kvm-block-blkio-10.1.0-26.el9.x 2.0 MB/s |  80 kB     00:00    
+(226/267): qemu-kvm-block-rbd-10.1.0-26.el9.x86 2.3 MB/s |  83 kB     00:00    
+(227/267): qemu-kvm-common-10.1.0-26.el9.x86_64  10 MB/s | 703 kB     00:00    
+(228/267): qemu-img-10.1.0-26.el9.x86_64.rpm     15 MB/s | 2.6 MB     00:00    
+(229/267): qemu-kvm-device-display-virtio-gpu-1 2.6 MB/s |  90 kB     00:00    
+(230/267): qemu-kvm-device-display-virtio-gpu-p 2.1 MB/s |  72 kB     00:00    
+(231/267): qemu-kvm-device-usb-host-10.1.0-26.e 2.6 MB/s |  86 kB     00:00    
+(232/267): qemu-kvm-device-usb-redirect-10.1.0- 2.9 MB/s |  92 kB     00:00    
+(233/267): qemu-kvm-device-display-virtio-vga-1 808 kB/s |  74 kB     00:00    
+(234/267): qemu-kvm-tools-10.1.0-26.el9.x86_64. 6.0 MB/s | 591 kB     00:00    
+(235/267): qemu-kvm-docs-10.1.0-26.el9.x86_64.r  14 MB/s | 1.4 MB     00:00    
+(236/267): qemu-kvm-ui-egl-headless-10.1.0-26.e 2.4 MB/s |  73 kB     00:00    
+(237/267): qemu-kvm-ui-opengl-10.1.0-26.el9.x86 2.6 MB/s |  81 kB     00:00    
+(238/267): redhat-logos-httpd-90.6-1.el9.noarch 572 kB/s |  15 kB     00:00    
+(239/267): qemu-pr-helper-10.1.0-26.el9.x86_64.  13 MB/s | 508 kB     00:00    
+(240/267): rpm-ostree-libs-2026.1-5.el9.x86_64. 923 kB/s |  29 kB     00:00    
+(241/267): qemu-kvm-core-10.1.0-26.el9.x86_64.r  13 MB/s | 5.1 MB     00:00    
+(242/267): scrub-2.6.1-4.el9.x86_64.rpm         1.7 MB/s |  47 kB     00:00    
+(243/267): seabios-bin-1.16.3-6.el9.noarch.rpm  4.3 MB/s | 106 kB     00:00    
+(244/267): seavgabios-bin-1.16.3-6.el9.noarch.r 1.6 MB/s |  40 kB     00:00    
+(245/267): slirp4netns-1.3.4-1.el9.x86_64.rpm   2.1 MB/s |  52 kB     00:00    
+(246/267): spirv-tools-libs-2026.1-1.el9.x86_64  32 MB/s | 1.6 MB     00:00    
+(247/267): sshpass-1.09-4.el9.x86_64.rpm        971 kB/s |  30 kB     00:00    
+(248/267): swtpm-0.8.0-2.el9_4.x86_64.rpm       1.9 MB/s |  46 kB     00:00    
+(249/267): swtpm-libs-0.8.0-2.el9_4.x86_64.rpm  2.1 MB/s |  52 kB     00:00    
+(250/267): rpm-ostree-2026.1-5.el9.x86_64.rpm    17 MB/s | 4.5 MB     00:00    
+(251/267): swtpm-tools-0.8.0-2.el9_4.x86_64.rpm 4.9 MB/s | 125 kB     00:00    
+(252/267): systemtap-devel-5.6-3.el9.x86_64.rpm  33 MB/s | 2.6 MB     00:00    
+(253/267): systemtap-runtime-5.6-3.el9.x86_64.r  18 MB/s | 500 kB     00:00    
+(254/267): tbb-2020.3-9.el9.x86_64.rpm          7.0 MB/s | 172 kB     00:00    
+(255/267): usbredir-0.13.0-2.el9.x86_64.rpm     2.1 MB/s |  53 kB     00:00    
+(256/267): virt-install-5.1.0-1.el9.noarch.rpm  1.7 MB/s |  47 kB     00:00    
+(257/267): virt-manager-common-5.1.0-1.el9.noar  23 MB/s | 1.2 MB     00:00    
+(258/267): systemtap-client-5.6-3.el9.x86_64.rp  17 MB/s | 4.3 MB     00:00    
+(259/267): virtiofsd-1.13.3-1.el9.x86_64.rpm     32 MB/s | 1.0 MB     00:00    
+(260/267): weldr-client-35.12-4.el9_6.x86_64.rp  42 MB/s | 3.3 MB     00:00    
+(261/267): xkeyboard-config-2.33-2.el9.noarch.r  28 MB/s | 866 kB     00:00    
+(262/267): xorriso-1.5.4-5.el9_5.x86_64.rpm     8.3 MB/s | 321 kB     00:00    
+(263/267): xz-devel-5.2.5-10.el9.x86_64.rpm     2.4 MB/s |  62 kB     00:00    
+(264/267): xz-lzma-compat-5.2.5-10.el9.x86_64.r 959 kB/s |  33 kB     00:00    
+(265/267): zlib-devel-1.2.11-40.el9.x86_64.rpm  2.0 MB/s |  47 kB     00:00    
+(266/267): skopeo-1.22.2-5.el9.x86_64.rpm        11 MB/s | 8.2 MB     00:00    
+(267/267): webkit2gtk3-jsc-2.54.3-1.el9_9.x86_6  19 MB/s | 9.1 MB     00:00    
+--------------------------------------------------------------------------------
+Total                                            52 MB/s | 336 MB     00:06     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : nspr-4.39.0-5.el9_6.x86_64                           1/267 
+  Installing       : nbdkit-server-1.38.5-12.el9.x86_64                   2/267 
+  Installing       : boost-system-1.75.0-14.el9.x86_64                    3/267 
+  Installing       : libaio-0.3.112-1.el9.x86_64                          4/267 
+  Installing       : qemu-img-17:10.1.0-26.el9.x86_64                     5/267 
+  Installing       : nss-util-3.124.0-5.el9_6.x86_64                      6/267 
+  Installing       : pixman-0.40.0-6.el9.x86_64                           7/267 
+  Running scriptlet: container-selinux-4:2.250.0-1.el9.noarch             8/267 
+  Installing       : container-selinux-4:2.250.0-1.el9.noarch             8/267 
+  Running scriptlet: container-selinux-4:2.250.0-1.el9.noarch             8/267 
+  Installing       : policycoreutils-python-utils-3.6-9.el9.noarch        9/267 
+  Installing       : libogg-2:1.3.4-6.el9.x86_64                         10/267 
+  Installing       : composefs-libs-1.0.8-1.el9.x86_64                   11/267 
+  Installing       : ostree-libs-2026.7-2.el9.x86_64                     12/267 
+  Installing       : apr-1.7.0-12.el9_3.x86_64                           13/267 
+  Installing       : apr-util-bdb-1.6.1-23.el9_8.1.x86_64                14/267 
+  Installing       : apr-util-openssl-1.6.1-23.el9_8.1.x86_64            15/267 
+  Installing       : apr-util-1.6.1-23.el9_8.1.x86_64                    16/267 
+  Installing       : protobuf-c-1.3.3-13.el9.x86_64                      17/267 
+  Installing       : make-1:4.3-8.el9.x86_64                             18/267 
+  Installing       : device-mapper-event-libs-9:1.02.207-6.el9_9.1.x8    19/267 
+  Installing       : composefs-1.0.8-1.el9.x86_64                        20/267 
+  Installing       : ostree-2026.7-2.el9.x86_64                          21/267 
+  Running scriptlet: ostree-2026.7-2.el9.x86_64                          21/267 
+Created symlink /etc/systemd/system/local-fs.target.wants/ostree-remount.service → /usr/lib/systemd/system/ostree-remount.service.
+
+  Running scriptlet: passt-selinux-0^20260728.gf8df3f1-1.el9.noarch      22/267 
+  Installing       : passt-selinux-0^20260728.gf8df3f1-1.el9.noarch      22/267 
+  Running scriptlet: passt-selinux-0^20260728.gf8df3f1-1.el9.noarch      22/267 
+  Installing       : passt-0^20260728.gf8df3f1-1.el9.x86_64              23/267 
+  Installing       : boost-thread-1.75.0-14.el9.x86_64                   24/267 
+  Running scriptlet: polkit-0.117-16.el9.x86_64                          25/267 
+  Installing       : polkit-0.117-16.el9.x86_64                          25/267 
+  Running scriptlet: polkit-0.117-16.el9.x86_64                          25/267 
+  Installing       : polkit-pkla-compat-0.1-21.el9.x86_64                26/267 
+  Installing       : ndctl-libs-82-1.el9.x86_64                          27/267 
+  Installing       : daxctl-libs-82-1.el9.x86_64                         28/267 
+  Installing       : m4-1.4.19-1.el9.x86_64                              29/267 
+  Installing       : libtpms-0.9.1-6.20211126git1ff6fe1f43.el9.x86_64    30/267 
+  Installing       : libslirp-4.4.0-8.el9.x86_64                         31/267 
+  Installing       : slirp4netns-1.3.4-1.el9.x86_64                      32/267 
+  Installing       : libmpc-1.2.1-4.el9.x86_64                           33/267 
+  Installing       : libglvnd-1:1.3.4-1.el9.x86_64                       34/267 
+  Installing       : libepoxy-1.5.5-4.el9.x86_64                         35/267 
+  Installing       : libX11-xcb-1.8.12-2.el9.x86_64                      36/267 
+  Installing       : fuse3-libs-3.10.2-9.el9.x86_64                      37/267 
+  Installing       : unzip-6.0-60.el9.x86_64                             38/267 
+  Installing       : shadow-utils-subid-2:4.9-17.el9.x86_64              39/267 
+  Installing       : librdmacm-61.0-3.el9.x86_64                         40/267 
+  Installing       : libproxy-0.4.15-35.el9.x86_64                       41/267 
+  Installing       : libnvme-1.16.2-1.el9.x86_64                         42/267 
+  Installing       : fuse-common-3.10.2-9.el9.x86_64                     43/267 
+  Installing       : fonts-filesystem-1:2.0.5-7.el9.1.noarch             44/267 
+  Installing       : bubblewrap-0.6.3-1.el9_9.1.x86_64                   45/267 
+  Installing       : avahi-libs-0.8-24.el9.x86_64                        46/267 
+  Installing       : adobe-source-code-pro-fonts-2.030.1.050-12.el9.1    47/267 
+  Installing       : abattis-cantarell-fonts-0.301-4.el9.noarch          48/267 
+  Installing       : gsettings-desktop-schemas-40.0-8.el9.x86_64         49/267 
+  Installing       : fuse-2.9.9-17.el9.x86_64                            50/267 
+  Installing       : fuse3-3.10.2-9.el9.x86_64                           51/267 
+  Installing       : fuse-overlayfs-1.17-1.el9.x86_64                    52/267 
+  Running scriptlet: fuse-overlayfs-1.17-1.el9.x86_64                    52/267 
+  Installing       : zip-3.0-35.el9.x86_64                               53/267 
+  Installing       : cpp-11.5.0-17.el9_9.x86_64                          54/267 
+  Installing       : swtpm-libs-0.8.0-2.el9_4.x86_64                     55/267 
+  Installing       : swtpm-0.8.0-2.el9_4.x86_64                          56/267 
+  Running scriptlet: swtpm-0.8.0-2.el9_4.x86_64                          56/267 
+  Installing       : bison-3.7.4-5.el9.x86_64                            57/267 
+  Installing       : flex-2.6.4-9.el9.x86_64                             58/267 
+  Installing       : libpmem-1.12.1-1.el9.x86_64                         59/267 
+  Installing       : device-mapper-event-9:1.02.207-6.el9_9.1.x86_64     60/267 
+  Running scriptlet: device-mapper-event-9:1.02.207-6.el9_9.1.x86_64     60/267 
+Created symlink /etc/systemd/system/sockets.target.wants/dm-event.socket → /usr/lib/systemd/system/dm-event.socket.
+
+  Installing       : lvm2-libs-9:2.03.33-6.el9_9.1.x86_64                61/267 
+  Running scriptlet: unbound-libs-1.26.1-1.el9_9.x86_64                  62/267 
+  Installing       : unbound-libs-1.26.1-1.el9_9.x86_64                  62/267 
+  Running scriptlet: unbound-libs-1.26.1-1.el9_9.x86_64                  62/267 
+Created symlink /etc/systemd/system/timers.target.wants/unbound-anchor.timer → /usr/lib/systemd/system/unbound-anchor.timer.
+
+  Installing       : gnutls-dane-3.8.10-9.el9_8.x86_64                   63/267 
+  Installing       : gnutls-utils-3.8.10-9.el9_8.x86_64                  64/267 
+  Installing       : swtpm-tools-0.8.0-2.el9_4.x86_64                    65/267 
+  Installing       : httpd-tools-2.4.62-17.el9_9.x86_64                  66/267 
+  Installing       : rpm-ostree-libs-2026.1-5.el9.x86_64                 67/267 
+  Installing       : flac-libs-1.3.3-10.el9_2.1.x86_64                   68/267 
+  Installing       : libvorbis-1:1.3.7-5.el9.x86_64                      69/267 
+  Running scriptlet: nbdkit-selinux-1.38.5-12.el9.noarch                 70/267 
+  Installing       : nbdkit-selinux-1.38.5-12.el9.noarch                 70/267 
+  Running scriptlet: nbdkit-selinux-1.38.5-12.el9.noarch                 70/267 
+  Installing       : nss-softokn-freebl-3.124.0-5.el9_6.x86_64           71/267 
+  Installing       : nss-softokn-3.124.0-5.el9_6.x86_64                  72/267 
+  Installing       : nss-3.124.0-5.el9_6.x86_64                          73/267 
+  Running scriptlet: nss-3.124.0-5.el9_6.x86_64                          73/267 
+  Installing       : nss-sysinit-3.124.0-5.el9_6.x86_64                  74/267 
+  Installing       : device-mapper-multipath-libs-0.8.7-48.el9.x86_64    75/267 
+  Installing       : qemu-pr-helper-17:10.1.0-26.el9.x86_64              76/267 
+  Installing       : boost-filesystem-1.75.0-14.el9.x86_64               77/267 
+  Installing       : nbdkit-basic-filters-1.38.5-12.el9.x86_64           78/267 
+  Installing       : nbdkit-basic-plugins-1.38.5-12.el9.x86_64           79/267 
+  Installing       : nbdkit-1.38.5-12.el9.x86_64                         80/267 
+  Installing       : nbdkit-curl-plugin-1.38.5-12.el9.x86_64             81/267 
+  Installing       : nbdkit-ssh-plugin-1.38.5-12.el9.x86_64              82/267 
+  Installing       : xz-lzma-compat-5.2.5-10.el9.x86_64                  83/267 
+  Installing       : xkeyboard-config-2.33-2.el9.noarch                  84/267 
+  Installing       : libxkbcommon-1.0.3-4.el9.x86_64                     85/267 
+  Installing       : webkit2gtk3-jsc-2.54.3-1.el9_9.x86_64               86/267 
+  Installing       : libproxy-webkitgtk4-0.4.15-35.el9.x86_64            87/267 
+  Installing       : glib-networking-2.68.3-3.el9_9.1.x86_64             88/267 
+  Installing       : libsoup-2.72.0-24.el9.x86_64                        89/267 
+  Installing       : osinfo-db-tools-1.10.0-1.el9.x86_64                 90/267 
+  Installing       : virtiofsd-1.13.3-1.el9.x86_64                       91/267 
+  Installing       : usbredir-0.13.0-2.el9.x86_64                        92/267 
+  Installing       : tbb-2020.3-9.el9.x86_64                             93/267 
+  Installing       : dyninst-13.0.0-1.el9.x86_64                         94/267 
+  Running scriptlet: dyninst-13.0.0-1.el9.x86_64                         94/267 
+  Running scriptlet: systemtap-runtime-5.6-3.el9.x86_64                  95/267 
+Creating group 'stapusr' with GID 156.
+Creating group 'stapsys' with GID 157.
+Creating group 'stapdev' with GID 158.
+Creating group 'stapunpriv' with GID 159.
+Creating user 'stapunpriv' (systemtap unprivileged user) with UID 159 and GID 159.
+
+  Installing       : systemtap-runtime-5.6-3.el9.x86_64                  95/267 
+  Running scriptlet: systemtap-runtime-5.6-3.el9.x86_64                  95/267 
+  Installing       : systemtap-client-5.6-3.el9.x86_64                   96/267 
+  Installing       : sshpass-1.09-4.el9.x86_64                           97/267 
+  Installing       : spirv-tools-libs-2026.1-1.el9.x86_64                98/267 
+  Installing       : seavgabios-bin-1.16.3-6.el9.noarch                  99/267 
+  Installing       : seabios-bin-1.16.3-6.el9.noarch                    100/267 
+  Installing       : scrub-2.6.1-4.el9.x86_64                           101/267 
+  Installing       : redhat-logos-httpd-90.6-1.el9.noarch               102/267 
+  Installing       : qemu-kvm-docs-17:10.1.0-26.el9.x86_64              103/267 
+  Installing       : python3-tomli-2.0.1-5.el9.noarch                   104/267 
+  Installing       : python3-resolvelib-0.5.4-5.el9.noarch              105/267 
+  Installing       : python3-pycdlib-1.11.0-5.el9.noarch                106/267 
+  Installing       : python3-osbuild-196-1.el9.x86_64                   107/267 
+  Installing       : python3-mako-1.1.4-6.el9.noarch                    108/267 
+  Installing       : python3-kickstart-3.32.16-1.el9.noarch             109/267 
+  Installing       : python3-argcomplete-1.12.0-5.el9.noarch            110/267 
+  Installing       : pbzip2-1.1.13-6.el9.x86_64                         111/267 
+  Installing       : osinfo-db-20260812-1.el9.noarch                    112/267 
+  Installing       : libosinfo-1.10.0-1.el9.x86_64                      113/267 
+  Installing       : osbuild-initrd-196-1.el9.x86_64                    114/267 
+  Installing       : opus-1.3.1-10.el9.x86_64                           115/267 
+  Installing       : nmap-ncat-3:7.92-5.el9.x86_64                      116/267 
+  Running scriptlet: nmap-ncat-3:7.92-5.el9.x86_64                      116/267 
+  Installing       : mesa-filesystem-26.1.1-1.el9.x86_64                117/267 
+  Installing       : mdevctl-1.3.0-1.el9.x86_64                         118/267 
+  Installing       : llvm-filesystem-23.1.3-1.el9.x86_64                119/267 
+  Installing       : llvm-libs-23.1.3-1.el9.x86_64                      120/267 
+  Installing       : libxshmfence-1.3-10.el9.x86_64                     121/267 
+  Installing       : libwayland-client-1.21.0-1.el9.x86_64              122/267 
+  Installing       : libnet-1.2-7.el9.x86_64                            123/267 
+  Installing       : criu-3.19-6.el9.x86_64                             124/267 
+  Installing       : criu-libs-3.19-6.el9.x86_64                        125/267 
+  Installing       : crun-1.29.1-1.el9.x86_64                           126/267 
+  Installing       : containers-common-5:5.8-2.el9.x86_64               127/267 
+  Installing       : skopeo-3:1.22.2-5.el9.x86_64                       128/267 
+  Running scriptlet: osbuild-selinux-196-1.el9.x86_64                   129/267 
+  Installing       : osbuild-selinux-196-1.el9.x86_64                   129/267 
+  Running scriptlet: osbuild-selinux-196-1.el9.x86_64                   129/267 
+  Installing       : osbuild-196-1.el9.x86_64                           130/267 
+  Installing       : osbuild-depsolve-dnf-196-1.el9.x86_64              131/267 
+  Installing       : osbuild-composer-core-176-1.el9.x86_64             132/267 
+  Installing       : libnbd-1.20.3-4.el9.x86_64                         133/267 
+  Installing       : libisofs-1.5.4-4.el9.x86_64                        134/267 
+  Installing       : libfdt-1.6.0-7.el9.x86_64                          135/267 
+  Installing       : libburn-1.5.4-5.el9.x86_64                         136/267 
+  Installing       : libisoburn-1.5.4-5.el9_5.x86_64                    137/267 
+  Running scriptlet: xorriso-1.5.4-5.el9_5.x86_64                       138/267 
+  Installing       : xorriso-1.5.4-5.el9_5.x86_64                       138/267 
+  Running scriptlet: xorriso-1.5.4-5.el9_5.x86_64                       138/267 
+  Installing       : libblkio-1.5.0-1.el9.x86_64                        139/267 
+  Installing       : libasyncns-0.8-22.el9.x86_64                       140/267 
+  Installing       : libXau-1.0.9-8.el9.x86_64                          141/267 
+  Installing       : libxcb-1.13.1-9.el9.x86_64                         142/267 
+  Installing       : libX11-common-1.8.12-2.el9.noarch                  143/267 
+  Installing       : libX11-1.8.12-2.el9.x86_64                         144/267 
+  Installing       : libXext-1.3.4-8.el9.x86_64                         145/267 
+  Installing       : libglvnd-egl-1:1.3.4-1.el9.x86_64                  146/267 
+  Installing       : mesa-libgbm-26.1.1-1.el9.x86_64                    147/267 
+  Installing       : mesa-dri-drivers-26.1.1-1.el9.x86_64               148/267 
+  Installing       : mesa-libEGL-26.1.1-1.el9.x86_64                    149/267 
+  Installing       : libXxf86vm-1.1.4-18.el9.x86_64                     150/267 
+  Installing       : libglvnd-glx-1:1.3.4-1.el9.x86_64                  151/267 
+  Installing       : mesa-libGL-26.1.1-1.el9.x86_64                     152/267 
+  Installing       : kernel-headers-5.14.0-769.el9.x86_64               153/267 
+  Installing       : isomd5sum-1:1.2.3-14.el9.x86_64                    154/267 
+  Installing       : ipxe-roms-qemu-20200823-9.git4bd064de.el9.noarch   155/267 
+  Installing       : qemu-kvm-common-17:10.1.0-26.el9.x86_64            156/267 
+  Running scriptlet: qemu-kvm-common-17:10.1.0-26.el9.x86_64            156/267 
+  Installing       : qemu-kvm-device-display-virtio-gpu-17:10.1.0-26.   157/267 
+  Installing       : qemu-kvm-ui-opengl-17:10.1.0-26.el9.x86_64         158/267 
+  Installing       : qemu-kvm-ui-egl-headless-17:10.1.0-26.el9.x86_64   159/267 
+  Installing       : qemu-kvm-device-display-virtio-gpu-pci-17:10.1.0   160/267 
+  Installing       : qemu-kvm-block-blkio-17:10.1.0-26.el9.x86_64       161/267 
+  Installing       : qemu-kvm-device-display-virtio-vga-17:10.1.0-26.   162/267 
+  Installing       : qemu-kvm-device-usb-host-17:10.1.0-26.el9.x86_64   163/267 
+  Installing       : qemu-kvm-device-usb-redirect-17:10.1.0-26.el9.x8   164/267 
+  Running scriptlet: httpd-filesystem-2.4.62-17.el9_9.noarch            165/267 
+  Installing       : httpd-filesystem-2.4.62-17.el9_9.noarch            165/267 
+  Installing       : gsm-1.0.19-6.el9.x86_64                            166/267 
+  Installing       : libsndfile-1.0.31-10.el9.x86_64                    167/267 
+  Installing       : pulseaudio-libs-15.0-3.el9.x86_64                  168/267 
+  Installing       : qemu-kvm-audio-pa-17:10.1.0-26.el9.x86_64          169/267 
+  Installing       : glibc-headers-2.34-290.el9_9.x86_64                170/267 
+  Installing       : edk2-ovmf-20241117-10.el9.noarch                   171/267 
+  Running scriptlet: dnsmasq-2.85-21.el9_9.x86_64                       172/267 
+  Installing       : dnsmasq-2.85-21.el9_9.x86_64                       172/267 
+  Running scriptlet: dnsmasq-2.85-21.el9_9.x86_64                       172/267 
+  Installing       : conmon-3:2.2.1-2.el9.x86_64                        173/267 
+  Installing       : capstone-4.0.2-13.el9_8.x86_64                     174/267 
+  Installing       : bootupd-0.2.35-2.el9.x86_64                        175/267 
+  Installing       : boost-iostreams-1.75.0-14.el9.x86_64               176/267 
+  Installing       : librados2-2:16.2.4-5.el9.x86_64                    177/267 
+  Running scriptlet: librados2-2:16.2.4-5.el9.x86_64                    177/267 
+  Installing       : librbd1-2:16.2.4-5.el9.x86_64                      178/267 
+  Running scriptlet: librbd1-2:16.2.4-5.el9.x86_64                      178/267 
+  Installing       : qemu-kvm-block-rbd-17:10.1.0-26.el9.x86_64         179/267 
+  Installing       : aardvark-dns-3:1.17.1-1.el9.x86_64                 180/267 
+  Installing       : netavark-3:1.17.2-3.el9.x86_64                     181/267 
+  Installing       : podman-6:5.8.5-5.el9_9.x86_64                      182/267 
+  Installing       : bootc-1.17.5-1.el9.x86_64                          183/267 
+  Installing       : rpm-ostree-2026.1-5.el9.x86_64                     184/267 
+  Running scriptlet: rpm-ostree-2026.1-5.el9.x86_64                     184/267 
+  Installing       : osbuild-ostree-196-1.el9.x86_64                    185/267 
+  Installing       : zstd-1.5.5-1.el9.x86_64                            186/267 
+  Installing       : systemd-container-252-79.el9_9.1.x86_64            187/267 
+  Installing       : python3-pyparsing-2.4.7-9.el9.noarch               188/267 
+  Installing       : python3-packaging-20.9-5.el9.noarch                189/267 
+  Installing       : python3-ply-3.11-14.el9.noarch                     190/267 
+  Installing       : python3-pycparser-2.20-6.el9.noarch                191/267 
+  Installing       : python3-cffi-1.14.5-5.el9.x86_64                   192/267 
+  Installing       : python3-cryptography-36.0.1-5.el9.x86_64           193/267 
+  Installing       : pkgconf-m4-1.7.3-10.el9.noarch                     194/267 
+  Installing       : numad-0.5-50.20251104git.el9.x86_64                195/267 
+  Running scriptlet: numad-0.5-50.20251104git.el9.x86_64                195/267 
+  Installing       : mtools-4.0.26-5.el9_7.x86_64                       196/267 
+  Installing       : syslinux-nonlinux-6.04-0.24.el9.noarch             197/267 
+  Installing       : syslinux-6.04-0.24.el9.x86_64                      198/267 
+  Installing       : mailcap-2.1.49-5.el9.noarch                        199/267 
+  Installing       : httpd-core-2.4.62-17.el9_9.x86_64                  200/267 
+  Installing       : mod_lua-2.4.62-17.el9_9.x86_64                     201/267 
+  Installing       : mod_http2-2.0.26-8.el9.x86_64                      202/267 
+  Installing       : httpd-2.4.62-17.el9_9.x86_64                       203/267 
+  Running scriptlet: httpd-2.4.62-17.el9_9.x86_64                       203/267 
+  Installing       : lzop-1.04-8.el9.x86_64                             204/267 
+  Installing       : libpng-2:1.6.37-17.el9.x86_64                      205/267 
+  Installing       : qemu-kvm-core-17:10.1.0-26.el9.x86_64              206/267 
+  Installing       : libpkgconf-1.7.3-10.el9.x86_64                     207/267 
+  Installing       : pkgconf-1.7.3-10.el9.x86_64                        208/267 
+  Installing       : pkgconf-pkg-config-1.7.3-10.el9.x86_64             209/267 
+  Installing       : libzstd-devel-1.5.5-1.el9.x86_64                   210/267 
+  Installing       : zlib-devel-1.2.11-40.el9.x86_64                    211/267 
+  Installing       : elfutils-libelf-devel-0.197-1.el9.x86_64           212/267 
+  Installing       : glibc-devel-2.34-290.el9_9.x86_64                  213/267 
+  Installing       : libxcrypt-devel-4.4.18-3.el9.x86_64                214/267 
+  Installing       : gcc-11.5.0-17.el9_9.x86_64                         215/267 
+  Installing       : openssl-devel-1:3.5.9-2.el9_9.x86_64               216/267 
+  Installing       : kernel-devel-5.14.0-769.el9.x86_64                 217/267 
+  Running scriptlet: kernel-devel-5.14.0-769.el9.x86_64                 217/267 
+  Installing       : xz-devel-5.2.5-10.el9.x86_64                       218/267 
+  Installing       : elfutils-devel-0.197-1.el9.x86_64                  219/267 
+  Installing       : systemtap-devel-5.6-3.el9.x86_64                   220/267 
+  Installing       : qemu-kvm-tools-17:10.1.0-26.el9.x86_64             221/267 
+  Installing       : qemu-kvm-17:10.1.0-26.el9.x86_64                   222/267 
+  Installing       : isns-utils-libs-0.101-5.el9.x86_64                 223/267 
+  Installing       : iscsi-initiator-utils-iscsiuio-6.2.1.13-0.gita65   224/267 
+  Running scriptlet: iscsi-initiator-utils-iscsiuio-6.2.1.13-0.gita65   224/267 
+Created symlink /etc/systemd/system/sockets.target.wants/iscsiuio.socket → /usr/lib/systemd/system/iscsiuio.socket.
+
+  Installing       : iscsi-initiator-utils-6.2.1.13-0.gita65ce4b.el9.   225/267 
+  Running scriptlet: iscsi-initiator-utils-6.2.1.13-0.gita65ce4b.el9.   225/267 
+Created symlink /etc/systemd/system/sysinit.target.wants/iscsi-starter.service → /usr/lib/systemd/system/iscsi-starter.service.
+Created symlink /etc/systemd/system/sockets.target.wants/iscsid.socket → /usr/lib/systemd/system/iscsid.socket.
+Created symlink /etc/systemd/system/sysinit.target.wants/iscsi-onboot.service → /usr/lib/systemd/system/iscsi-onboot.service.
+
+  Installing       : dosfstools-4.2-3.el9.x86_64                        226/267 
+  Installing       : lorax-templates-generic-34.9.33-1.el9.x86_64       227/267 
+  Installing       : lorax-templates-rhel-9.7-3.el9.noarch              228/267 
+  Installing       : lorax-34.9.33-1.el9.x86_64                         229/267 
+  Installing       : device-mapper-persistent-data-1.1.0-1.el9.x86_64   230/267 
+  Installing       : lvm2-9:2.03.33-6.el9_9.1.x86_64                    231/267 
+  Running scriptlet: lvm2-9:2.03.33-6.el9_9.1.x86_64                    231/267 
+Created symlink /etc/systemd/system/sysinit.target.wants/lvm2-monitor.service → /usr/lib/systemd/system/lvm2-monitor.service.
+Created symlink /etc/systemd/system/sysinit.target.wants/lvm2-lvmpolld.socket → /usr/lib/systemd/system/lvm2-lvmpolld.socket.
+
+  Installing       : osbuild-lvm2-196-1.el9.x86_64                      232/267 
+  Installing       : cyrus-sasl-gssapi-2.1.27-22.el9.x86_64             233/267 
+  Installing       : libvirt-libs-11.10.0-20.el9.x86_64                 234/267 
+  Running scriptlet: libvirt-daemon-lock-11.10.0-20.el9.x86_64          235/267 
+  Installing       : libvirt-daemon-lock-11.10.0-20.el9.x86_64          235/267 
+  Running scriptlet: libvirt-daemon-log-11.10.0-20.el9.x86_64           236/267 
+  Installing       : libvirt-daemon-log-11.10.0-20.el9.x86_64           236/267 
+  Installing       : libvirt-client-11.10.0-20.el9.x86_64               237/267 
+  Running scriptlet: libvirt-daemon-common-11.10.0-20.el9.x86_64        238/267 
+  Installing       : libvirt-daemon-common-11.10.0-20.el9.x86_64        238/267 
+  Running scriptlet: libvirt-daemon-driver-storage-core-11.10.0-20.el   239/267 
+  Installing       : libvirt-daemon-driver-storage-core-11.10.0-20.el   239/267 
+  Installing       : libvirt-daemon-plugin-lockd-11.10.0-20.el9.x86_6   240/267 
+  Running scriptlet: libvirt-daemon-proxy-11.10.0-20.el9.x86_64         241/267 
+  Installing       : libvirt-daemon-proxy-11.10.0-20.el9.x86_64         241/267 
+  Running scriptlet: libvirt-daemon-11.10.0-20.el9.x86_64               242/267 
+  Installing       : libvirt-daemon-11.10.0-20.el9.x86_64               242/267 
+  Installing       : libvirt-daemon-driver-storage-disk-11.10.0-20.el   243/267 
+  Installing       : libvirt-daemon-driver-storage-iscsi-11.10.0-20.e   244/267 
+  Installing       : libvirt-daemon-driver-storage-logical-11.10.0-20   245/267 
+  Installing       : libvirt-daemon-driver-storage-mpath-11.10.0-20.e   246/267 
+  Installing       : libvirt-daemon-driver-storage-rbd-11.10.0-20.el9   247/267 
+  Installing       : libvirt-daemon-driver-storage-scsi-11.10.0-20.el   248/267 
+  Installing       : libvirt-daemon-driver-storage-11.10.0-20.el9.x86   249/267 
+  Running scriptlet: libvirt-daemon-driver-interface-11.10.0-20.el9.x   250/267 
+  Installing       : libvirt-daemon-driver-interface-11.10.0-20.el9.x   250/267 
+  Running scriptlet: libvirt-daemon-driver-network-11.10.0-20.el9.x86   251/267 
+  Installing       : libvirt-daemon-driver-network-11.10.0-20.el9.x86   251/267 
+  Running scriptlet: libvirt-daemon-driver-network-11.10.0-20.el9.x86   251/267 
+  Running scriptlet: libvirt-daemon-driver-nodedev-11.10.0-20.el9.x86   252/267 
+  Installing       : libvirt-daemon-driver-nodedev-11.10.0-20.el9.x86   252/267 
+  Running scriptlet: libvirt-daemon-driver-nwfilter-11.10.0-20.el9.x8   253/267 
+  Installing       : libvirt-daemon-driver-nwfilter-11.10.0-20.el9.x8   253/267 
+  Running scriptlet: libvirt-daemon-driver-secret-11.10.0-20.el9.x86_   254/267 
+  Installing       : libvirt-daemon-driver-secret-11.10.0-20.el9.x86_   254/267 
+  Installing       : libvirt-ssh-proxy-11.10.0-20.el9.x86_64            255/267 
+  Installing       : python3-libvirt-11.10.0-2.el9.x86_64               256/267 
+  Installing       : virt-manager-common-5.1.0-1.el9.noarch             257/267 
+  Installing       : cryptsetup-2.8.8-1.el9.x86_64                      258/267 
+  Installing       : osbuild-luks2-196-1.el9.x86_64                     259/267 
+  Installing       : osbuild-composer-worker-176-1.el9.x86_64           260/267 
+  Running scriptlet: osbuild-composer-worker-176-1.el9.x86_64           260/267 
+  Installing       : bzip2-1.0.8-11.el9.x86_64                          261/267 
+  Running scriptlet: libvirt-daemon-driver-qemu-11.10.0-20.el9.x86_64   262/267 
+  Installing       : libvirt-daemon-driver-qemu-11.10.0-20.el9.x86_64   262/267 
+  Installing       : libvirt-daemon-kvm-11.10.0-20.el9.x86_64           263/267 
+  Installing       : osbuild-composer-176-1.el9.x86_64                  264/267 
+  Running scriptlet: osbuild-composer-176-1.el9.x86_64                  264/267 
+  Installing       : virt-install-5.1.0-1.el9.noarch                    265/267 
+  Installing       : ansible-core-1:2.14.18-6.el9.x86_64                266/267 
+  Installing       : weldr-client-35.12-4.el9_6.x86_64                  267/267 
+  Running scriptlet: container-selinux-4:2.250.0-1.el9.noarch           267/267 
+  Running scriptlet: passt-selinux-0^20260728.gf8df3f1-1.el9.noarch     267/267 
+  Running scriptlet: swtpm-0.8.0-2.el9_4.x86_64                         267/267 
+  Running scriptlet: nbdkit-selinux-1.38.5-12.el9.noarch                267/267 
+  Running scriptlet: nss-3.124.0-5.el9_6.x86_64                         267/267 
+  Running scriptlet: osbuild-selinux-196-1.el9.x86_64                   267/267 
+  Running scriptlet: httpd-2.4.62-17.el9_9.x86_64                       267/267 
+  Running scriptlet: libvirt-daemon-lock-11.10.0-20.el9.x86_64          267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtlockd.socket → /usr/lib/systemd/system/virtlockd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtlockd-admin.socket → /usr/lib/systemd/system/virtlockd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-log-11.10.0-20.el9.x86_64           267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtlogd.socket → /usr/lib/systemd/system/virtlogd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtlogd-admin.socket → /usr/lib/systemd/system/virtlogd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-common-11.10.0-20.el9.x86_64        267/267 
+  Running scriptlet: libvirt-daemon-driver-storage-core-11.10.0-20.el   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtstoraged.socket → /usr/lib/systemd/system/virtstoraged.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtstoraged-ro.socket → /usr/lib/systemd/system/virtstoraged-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtstoraged-admin.socket → /usr/lib/systemd/system/virtstoraged-admin.socket.
+
+  Running scriptlet: libvirt-daemon-proxy-11.10.0-20.el9.x86_64         267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtproxyd.socket → /usr/lib/systemd/system/virtproxyd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtproxyd-ro.socket → /usr/lib/systemd/system/virtproxyd-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtproxyd-admin.socket → /usr/lib/systemd/system/virtproxyd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-11.10.0-20.el9.x86_64               267/267 
+  Running scriptlet: libvirt-daemon-driver-interface-11.10.0-20.el9.x   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtinterfaced.socket → /usr/lib/systemd/system/virtinterfaced.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtinterfaced-ro.socket → /usr/lib/systemd/system/virtinterfaced-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtinterfaced-admin.socket → /usr/lib/systemd/system/virtinterfaced-admin.socket.
+
+  Running scriptlet: libvirt-daemon-driver-network-11.10.0-20.el9.x86   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtnetworkd.socket → /usr/lib/systemd/system/virtnetworkd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnetworkd-ro.socket → /usr/lib/systemd/system/virtnetworkd-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnetworkd-admin.socket → /usr/lib/systemd/system/virtnetworkd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-driver-nodedev-11.10.0-20.el9.x86   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtnodedevd.socket → /usr/lib/systemd/system/virtnodedevd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnodedevd-ro.socket → /usr/lib/systemd/system/virtnodedevd-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnodedevd-admin.socket → /usr/lib/systemd/system/virtnodedevd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-driver-nwfilter-11.10.0-20.el9.x8   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtnwfilterd.socket → /usr/lib/systemd/system/virtnwfilterd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnwfilterd-ro.socket → /usr/lib/systemd/system/virtnwfilterd-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtnwfilterd-admin.socket → /usr/lib/systemd/system/virtnwfilterd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-driver-secret-11.10.0-20.el9.x86_   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtsecretd.socket → /usr/lib/systemd/system/virtsecretd.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtsecretd-ro.socket → /usr/lib/systemd/system/virtsecretd-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtsecretd-admin.socket → /usr/lib/systemd/system/virtsecretd-admin.socket.
+
+  Running scriptlet: libvirt-daemon-driver-qemu-11.10.0-20.el9.x86_64   267/267 
+Created symlink /etc/systemd/system/sockets.target.wants/virtqemud.socket → /usr/lib/systemd/system/virtqemud.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtqemud-ro.socket → /usr/lib/systemd/system/virtqemud-ro.socket.
+Created symlink /etc/systemd/system/sockets.target.wants/virtqemud-admin.socket → /usr/lib/systemd/system/virtqemud-admin.socket.
+Created symlink /etc/systemd/system/multi-user.target.wants/virtqemud.service → /usr/lib/systemd/system/virtqemud.service.
+
+  Running scriptlet: weldr-client-35.12-4.el9_6.x86_64                  267/267 
+Creating group 'weldr' with GID 998.
+Creating group '_osbuild-composer' with GID 989.
+Creating user '_osbuild-composer' (OSBuild Composer user) with UID 989 and GID 989.
+
+  Verifying        : adobe-source-code-pro-fonts-2.030.1.050-12.el9.1     1/267 
+  Verifying        : avahi-libs-0.8-24.el9.x86_64                         2/267 
+  Verifying        : bubblewrap-0.6.3-1.el9_9.1.x86_64                    3/267 
+  Verifying        : bzip2-1.0.8-11.el9.x86_64                            4/267 
+  Verifying        : cryptsetup-2.8.8-1.el9.x86_64                        5/267 
+  Verifying        : cyrus-sasl-gssapi-2.1.27-22.el9.x86_64               6/267 
+  Verifying        : daxctl-libs-82-1.el9.x86_64                          7/267 
+  Verifying        : device-mapper-event-9:1.02.207-6.el9_9.1.x86_64      8/267 
+  Verifying        : device-mapper-event-libs-9:1.02.207-6.el9_9.1.x8     9/267 
+  Verifying        : device-mapper-multipath-libs-0.8.7-48.el9.x86_64    10/267 
+  Verifying        : device-mapper-persistent-data-1.1.0-1.el9.x86_64    11/267 
+  Verifying        : dosfstools-4.2-3.el9.x86_64                         12/267 
+  Verifying        : fonts-filesystem-1:2.0.5-7.el9.1.noarch             13/267 
+  Verifying        : fuse-2.9.9-17.el9.x86_64                            14/267 
+  Verifying        : fuse-common-3.10.2-9.el9.x86_64                     15/267 
+  Verifying        : glib-networking-2.68.3-3.el9_9.1.x86_64             16/267 
+  Verifying        : gsettings-desktop-schemas-40.0-8.el9.x86_64         17/267 
+  Verifying        : iscsi-initiator-utils-6.2.1.13-0.gita65ce4b.el9.    18/267 
+  Verifying        : iscsi-initiator-utils-iscsiuio-6.2.1.13-0.gita65    19/267 
+  Verifying        : isns-utils-libs-0.101-5.el9.x86_64                  20/267 
+  Verifying        : libaio-0.3.112-1.el9.x86_64                         21/267 
+  Verifying        : libnvme-1.16.2-1.el9.x86_64                         22/267 
+  Verifying        : libpkgconf-1.7.3-10.el9.x86_64                      23/267 
+  Verifying        : libpng-2:1.6.37-17.el9.x86_64                       24/267 
+  Verifying        : libproxy-0.4.15-35.el9.x86_64                       25/267 
+  Verifying        : librdmacm-61.0-3.el9.x86_64                         26/267 
+  Verifying        : lvm2-9:2.03.33-6.el9_9.1.x86_64                     27/267 
+  Verifying        : lvm2-libs-9:2.03.33-6.el9_9.1.x86_64                28/267 
+  Verifying        : lzop-1.04-8.el9.x86_64                              29/267 
+  Verifying        : mailcap-2.1.49-5.el9.noarch                         30/267 
+  Verifying        : make-1:4.3-8.el9.x86_64                             31/267 
+  Verifying        : mtools-4.0.26-5.el9_7.x86_64                        32/267 
+  Verifying        : ndctl-libs-82-1.el9.x86_64                          33/267 
+  Verifying        : numad-0.5-50.20251104git.el9.x86_64                 34/267 
+  Verifying        : pkgconf-1.7.3-10.el9.x86_64                         35/267 
+  Verifying        : pkgconf-m4-1.7.3-10.el9.noarch                      36/267 
+  Verifying        : pkgconf-pkg-config-1.7.3-10.el9.x86_64              37/267 
+  Verifying        : polkit-0.117-16.el9.x86_64                          38/267 
+  Verifying        : polkit-pkla-compat-0.1-21.el9.x86_64                39/267 
+  Verifying        : protobuf-c-1.3.3-13.el9.x86_64                      40/267 
+  Verifying        : python3-cffi-1.14.5-5.el9.x86_64                    41/267 
+  Verifying        : python3-cryptography-36.0.1-5.el9.x86_64            42/267 
+  Verifying        : python3-ply-3.11-14.el9.noarch                      43/267 
+  Verifying        : python3-pycparser-2.20-6.el9.noarch                 44/267 
+  Verifying        : python3-pyparsing-2.4.7-9.el9.noarch                45/267 
+  Verifying        : shadow-utils-subid-2:4.9-17.el9.x86_64              46/267 
+  Verifying        : syslinux-6.04-0.24.el9.x86_64                       47/267 
+  Verifying        : syslinux-nonlinux-6.04-0.24.el9.noarch              48/267 
+  Verifying        : systemd-container-252-79.el9_9.1.x86_64             49/267 
+  Verifying        : unbound-libs-1.26.1-1.el9_9.x86_64                  50/267 
+  Verifying        : unzip-6.0-60.el9.x86_64                             51/267 
+  Verifying        : zip-3.0-35.el9.x86_64                               52/267 
+  Verifying        : zstd-1.5.5-1.el9.x86_64                             53/267 
+  Verifying        : aardvark-dns-3:1.17.1-1.el9.x86_64                  54/267 
+  Verifying        : abattis-cantarell-fonts-0.301-4.el9.noarch          55/267 
+  Verifying        : ansible-core-1:2.14.18-6.el9.x86_64                 56/267 
+  Verifying        : apr-1.7.0-12.el9_3.x86_64                           57/267 
+  Verifying        : apr-util-1.6.1-23.el9_8.1.x86_64                    58/267 
+  Verifying        : apr-util-bdb-1.6.1-23.el9_8.1.x86_64                59/267 
+  Verifying        : apr-util-openssl-1.6.1-23.el9_8.1.x86_64            60/267 
+  Verifying        : bison-3.7.4-5.el9.x86_64                            61/267 
+  Verifying        : boost-filesystem-1.75.0-14.el9.x86_64               62/267 
+  Verifying        : boost-iostreams-1.75.0-14.el9.x86_64                63/267 
+  Verifying        : boost-system-1.75.0-14.el9.x86_64                   64/267 
+  Verifying        : boost-thread-1.75.0-14.el9.x86_64                   65/267 
+  Verifying        : bootc-1.17.5-1.el9.x86_64                           66/267 
+  Verifying        : bootupd-0.2.35-2.el9.x86_64                         67/267 
+  Verifying        : capstone-4.0.2-13.el9_8.x86_64                      68/267 
+  Verifying        : composefs-1.0.8-1.el9.x86_64                        69/267 
+  Verifying        : composefs-libs-1.0.8-1.el9.x86_64                   70/267 
+  Verifying        : conmon-3:2.2.1-2.el9.x86_64                         71/267 
+  Verifying        : container-selinux-4:2.250.0-1.el9.noarch            72/267 
+  Verifying        : containers-common-5:5.8-2.el9.x86_64                73/267 
+  Verifying        : cpp-11.5.0-17.el9_9.x86_64                          74/267 
+  Verifying        : criu-3.19-6.el9.x86_64                              75/267 
+  Verifying        : criu-libs-3.19-6.el9.x86_64                         76/267 
+  Verifying        : crun-1.29.1-1.el9.x86_64                            77/267 
+  Verifying        : dnsmasq-2.85-21.el9_9.x86_64                        78/267 
+  Verifying        : dyninst-13.0.0-1.el9.x86_64                         79/267 
+  Verifying        : edk2-ovmf-20241117-10.el9.noarch                    80/267 
+  Verifying        : elfutils-devel-0.197-1.el9.x86_64                   81/267 
+  Verifying        : elfutils-libelf-devel-0.197-1.el9.x86_64            82/267 
+  Verifying        : flac-libs-1.3.3-10.el9_2.1.x86_64                   83/267 
+  Verifying        : flex-2.6.4-9.el9.x86_64                             84/267 
+  Verifying        : fuse-overlayfs-1.17-1.el9.x86_64                    85/267 
+  Verifying        : fuse3-3.10.2-9.el9.x86_64                           86/267 
+  Verifying        : fuse3-libs-3.10.2-9.el9.x86_64                      87/267 
+  Verifying        : gcc-11.5.0-17.el9_9.x86_64                          88/267 
+  Verifying        : glibc-devel-2.34-290.el9_9.x86_64                   89/267 
+  Verifying        : glibc-headers-2.34-290.el9_9.x86_64                 90/267 
+  Verifying        : gnutls-dane-3.8.10-9.el9_8.x86_64                   91/267 
+  Verifying        : gnutls-utils-3.8.10-9.el9_8.x86_64                  92/267 
+  Verifying        : gsm-1.0.19-6.el9.x86_64                             93/267 
+  Verifying        : httpd-2.4.62-17.el9_9.x86_64                        94/267 
+  Verifying        : httpd-core-2.4.62-17.el9_9.x86_64                   95/267 
+  Verifying        : httpd-filesystem-2.4.62-17.el9_9.noarch             96/267 
+  Verifying        : httpd-tools-2.4.62-17.el9_9.x86_64                  97/267 
+  Verifying        : ipxe-roms-qemu-20200823-9.git4bd064de.el9.noarch    98/267 
+  Verifying        : isomd5sum-1:1.2.3-14.el9.x86_64                     99/267 
+  Verifying        : kernel-devel-5.14.0-769.el9.x86_64                 100/267 
+  Verifying        : kernel-headers-5.14.0-769.el9.x86_64               101/267 
+  Verifying        : libX11-1.8.12-2.el9.x86_64                         102/267 
+  Verifying        : libX11-common-1.8.12-2.el9.noarch                  103/267 
+  Verifying        : libX11-xcb-1.8.12-2.el9.x86_64                     104/267 
+  Verifying        : libXau-1.0.9-8.el9.x86_64                          105/267 
+  Verifying        : libXext-1.3.4-8.el9.x86_64                         106/267 
+  Verifying        : libXxf86vm-1.1.4-18.el9.x86_64                     107/267 
+  Verifying        : libasyncns-0.8-22.el9.x86_64                       108/267 
+  Verifying        : libblkio-1.5.0-1.el9.x86_64                        109/267 
+  Verifying        : libburn-1.5.4-5.el9.x86_64                         110/267 
+  Verifying        : libepoxy-1.5.5-4.el9.x86_64                        111/267 
+  Verifying        : libfdt-1.6.0-7.el9.x86_64                          112/267 
+  Verifying        : libglvnd-1:1.3.4-1.el9.x86_64                      113/267 
+  Verifying        : libglvnd-egl-1:1.3.4-1.el9.x86_64                  114/267 
+  Verifying        : libglvnd-glx-1:1.3.4-1.el9.x86_64                  115/267 
+  Verifying        : libisoburn-1.5.4-5.el9_5.x86_64                    116/267 
+  Verifying        : libisofs-1.5.4-4.el9.x86_64                        117/267 
+  Verifying        : libmpc-1.2.1-4.el9.x86_64                          118/267 
+  Verifying        : libnbd-1.20.3-4.el9.x86_64                         119/267 
+  Verifying        : libnet-1.2-7.el9.x86_64                            120/267 
+  Verifying        : libogg-2:1.3.4-6.el9.x86_64                        121/267 
+  Verifying        : libosinfo-1.10.0-1.el9.x86_64                      122/267 
+  Verifying        : libpmem-1.12.1-1.el9.x86_64                        123/267 
+  Verifying        : libproxy-webkitgtk4-0.4.15-35.el9.x86_64           124/267 
+  Verifying        : librados2-2:16.2.4-5.el9.x86_64                    125/267 
+  Verifying        : librbd1-2:16.2.4-5.el9.x86_64                      126/267 
+  Verifying        : libslirp-4.4.0-8.el9.x86_64                        127/267 
+  Verifying        : libsndfile-1.0.31-10.el9.x86_64                    128/267 
+  Verifying        : libsoup-2.72.0-24.el9.x86_64                       129/267 
+  Verifying        : libtpms-0.9.1-6.20211126git1ff6fe1f43.el9.x86_64   130/267 
+  Verifying        : libvirt-client-11.10.0-20.el9.x86_64               131/267 
+  Verifying        : libvirt-daemon-11.10.0-20.el9.x86_64               132/267 
+  Verifying        : libvirt-daemon-common-11.10.0-20.el9.x86_64        133/267 
+  Verifying        : libvirt-daemon-driver-interface-11.10.0-20.el9.x   134/267 
+  Verifying        : libvirt-daemon-driver-network-11.10.0-20.el9.x86   135/267 
+  Verifying        : libvirt-daemon-driver-nodedev-11.10.0-20.el9.x86   136/267 
+  Verifying        : libvirt-daemon-driver-nwfilter-11.10.0-20.el9.x8   137/267 
+  Verifying        : libvirt-daemon-driver-qemu-11.10.0-20.el9.x86_64   138/267 
+  Verifying        : libvirt-daemon-driver-secret-11.10.0-20.el9.x86_   139/267 
+  Verifying        : libvirt-daemon-driver-storage-11.10.0-20.el9.x86   140/267 
+  Verifying        : libvirt-daemon-driver-storage-core-11.10.0-20.el   141/267 
+  Verifying        : libvirt-daemon-driver-storage-disk-11.10.0-20.el   142/267 
+  Verifying        : libvirt-daemon-driver-storage-iscsi-11.10.0-20.e   143/267 
+  Verifying        : libvirt-daemon-driver-storage-logical-11.10.0-20   144/267 
+  Verifying        : libvirt-daemon-driver-storage-mpath-11.10.0-20.e   145/267 
+  Verifying        : libvirt-daemon-driver-storage-rbd-11.10.0-20.el9   146/267 
+  Verifying        : libvirt-daemon-driver-storage-scsi-11.10.0-20.el   147/267 
+  Verifying        : libvirt-daemon-kvm-11.10.0-20.el9.x86_64           148/267 
+  Verifying        : libvirt-daemon-lock-11.10.0-20.el9.x86_64          149/267 
+  Verifying        : libvirt-daemon-log-11.10.0-20.el9.x86_64           150/267 
+  Verifying        : libvirt-daemon-plugin-lockd-11.10.0-20.el9.x86_6   151/267 
+  Verifying        : libvirt-daemon-proxy-11.10.0-20.el9.x86_64         152/267 
+  Verifying        : libvirt-libs-11.10.0-20.el9.x86_64                 153/267 
+  Verifying        : libvirt-ssh-proxy-11.10.0-20.el9.x86_64            154/267 
+  Verifying        : libvorbis-1:1.3.7-5.el9.x86_64                     155/267 
+  Verifying        : libwayland-client-1.21.0-1.el9.x86_64              156/267 
+  Verifying        : libxcb-1.13.1-9.el9.x86_64                         157/267 
+  Verifying        : libxcrypt-devel-4.4.18-3.el9.x86_64                158/267 
+  Verifying        : libxkbcommon-1.0.3-4.el9.x86_64                    159/267 
+  Verifying        : libxshmfence-1.3-10.el9.x86_64                     160/267 
+  Verifying        : libzstd-devel-1.5.5-1.el9.x86_64                   161/267 
+  Verifying        : llvm-filesystem-23.1.3-1.el9.x86_64                162/267 
+  Verifying        : llvm-libs-23.1.3-1.el9.x86_64                      163/267 
+  Verifying        : lorax-34.9.33-1.el9.x86_64                         164/267 
+  Verifying        : lorax-templates-generic-34.9.33-1.el9.x86_64       165/267 
+  Verifying        : lorax-templates-rhel-9.7-3.el9.noarch              166/267 
+  Verifying        : m4-1.4.19-1.el9.x86_64                             167/267 
+  Verifying        : mdevctl-1.3.0-1.el9.x86_64                         168/267 
+  Verifying        : mesa-dri-drivers-26.1.1-1.el9.x86_64               169/267 
+  Verifying        : mesa-filesystem-26.1.1-1.el9.x86_64                170/267 
+  Verifying        : mesa-libEGL-26.1.1-1.el9.x86_64                    171/267 
+  Verifying        : mesa-libGL-26.1.1-1.el9.x86_64                     172/267 
+  Verifying        : mesa-libgbm-26.1.1-1.el9.x86_64                    173/267 
+  Verifying        : mod_http2-2.0.26-8.el9.x86_64                      174/267 
+  Verifying        : mod_lua-2.4.62-17.el9_9.x86_64                     175/267 
+  Verifying        : nbdkit-1.38.5-12.el9.x86_64                        176/267 
+  Verifying        : nbdkit-basic-filters-1.38.5-12.el9.x86_64          177/267 
+  Verifying        : nbdkit-basic-plugins-1.38.5-12.el9.x86_64          178/267 
+  Verifying        : nbdkit-curl-plugin-1.38.5-12.el9.x86_64            179/267 
+  Verifying        : nbdkit-selinux-1.38.5-12.el9.noarch                180/267 
+  Verifying        : nbdkit-server-1.38.5-12.el9.x86_64                 181/267 
+  Verifying        : nbdkit-ssh-plugin-1.38.5-12.el9.x86_64             182/267 
+  Verifying        : netavark-3:1.17.2-3.el9.x86_64                     183/267 
+  Verifying        : nmap-ncat-3:7.92-5.el9.x86_64                      184/267 
+  Verifying        : nspr-4.39.0-5.el9_6.x86_64                         185/267 
+  Verifying        : nss-3.124.0-5.el9_6.x86_64                         186/267 
+  Verifying        : nss-softokn-3.124.0-5.el9_6.x86_64                 187/267 
+  Verifying        : nss-softokn-freebl-3.124.0-5.el9_6.x86_64          188/267 
+  Verifying        : nss-sysinit-3.124.0-5.el9_6.x86_64                 189/267 
+  Verifying        : nss-util-3.124.0-5.el9_6.x86_64                    190/267 
+  Verifying        : openssl-devel-1:3.5.9-2.el9_9.x86_64               191/267 
+  Verifying        : opus-1.3.1-10.el9.x86_64                           192/267 
+  Verifying        : osbuild-196-1.el9.x86_64                           193/267 
+  Verifying        : osbuild-composer-176-1.el9.x86_64                  194/267 
+  Verifying        : osbuild-composer-core-176-1.el9.x86_64             195/267 
+  Verifying        : osbuild-composer-worker-176-1.el9.x86_64           196/267 
+  Verifying        : osbuild-depsolve-dnf-196-1.el9.x86_64              197/267 
+  Verifying        : osbuild-initrd-196-1.el9.x86_64                    198/267 
+  Verifying        : osbuild-luks2-196-1.el9.x86_64                     199/267 
+  Verifying        : osbuild-lvm2-196-1.el9.x86_64                      200/267 
+  Verifying        : osbuild-ostree-196-1.el9.x86_64                    201/267 
+  Verifying        : osbuild-selinux-196-1.el9.x86_64                   202/267 
+  Verifying        : osinfo-db-20260812-1.el9.noarch                    203/267 
+  Verifying        : osinfo-db-tools-1.10.0-1.el9.x86_64                204/267 
+  Verifying        : ostree-2026.7-2.el9.x86_64                         205/267 
+  Verifying        : ostree-libs-2026.7-2.el9.x86_64                    206/267 
+  Verifying        : passt-0^20260728.gf8df3f1-1.el9.x86_64             207/267 
+  Verifying        : passt-selinux-0^20260728.gf8df3f1-1.el9.noarch     208/267 
+  Verifying        : pbzip2-1.1.13-6.el9.x86_64                         209/267 
+  Verifying        : pixman-0.40.0-6.el9.x86_64                         210/267 
+  Verifying        : podman-6:5.8.5-5.el9_9.x86_64                      211/267 
+  Verifying        : policycoreutils-python-utils-3.6-9.el9.noarch      212/267 
+  Verifying        : pulseaudio-libs-15.0-3.el9.x86_64                  213/267 
+  Verifying        : python3-argcomplete-1.12.0-5.el9.noarch            214/267 
+  Verifying        : python3-kickstart-3.32.16-1.el9.noarch             215/267 
+  Verifying        : python3-libvirt-11.10.0-2.el9.x86_64               216/267 
+  Verifying        : python3-mako-1.1.4-6.el9.noarch                    217/267 
+  Verifying        : python3-osbuild-196-1.el9.x86_64                   218/267 
+  Verifying        : python3-packaging-20.9-5.el9.noarch                219/267 
+  Verifying        : python3-pycdlib-1.11.0-5.el9.noarch                220/267 
+  Verifying        : python3-resolvelib-0.5.4-5.el9.noarch              221/267 
+  Verifying        : python3-tomli-2.0.1-5.el9.noarch                   222/267 
+  Verifying        : qemu-img-17:10.1.0-26.el9.x86_64                   223/267 
+  Verifying        : qemu-kvm-17:10.1.0-26.el9.x86_64                   224/267 
+  Verifying        : qemu-kvm-audio-pa-17:10.1.0-26.el9.x86_64          225/267 
+  Verifying        : qemu-kvm-block-blkio-17:10.1.0-26.el9.x86_64       226/267 
+  Verifying        : qemu-kvm-block-rbd-17:10.1.0-26.el9.x86_64         227/267 
+  Verifying        : qemu-kvm-common-17:10.1.0-26.el9.x86_64            228/267 
+  Verifying        : qemu-kvm-core-17:10.1.0-26.el9.x86_64              229/267 
+  Verifying        : qemu-kvm-device-display-virtio-gpu-17:10.1.0-26.   230/267 
+  Verifying        : qemu-kvm-device-display-virtio-gpu-pci-17:10.1.0   231/267 
+  Verifying        : qemu-kvm-device-display-virtio-vga-17:10.1.0-26.   232/267 
+  Verifying        : qemu-kvm-device-usb-host-17:10.1.0-26.el9.x86_64   233/267 
+  Verifying        : qemu-kvm-device-usb-redirect-17:10.1.0-26.el9.x8   234/267 
+  Verifying        : qemu-kvm-docs-17:10.1.0-26.el9.x86_64              235/267 
+  Verifying        : qemu-kvm-tools-17:10.1.0-26.el9.x86_64             236/267 
+  Verifying        : qemu-kvm-ui-egl-headless-17:10.1.0-26.el9.x86_64   237/267 
+  Verifying        : qemu-kvm-ui-opengl-17:10.1.0-26.el9.x86_64         238/267 
+  Verifying        : qemu-pr-helper-17:10.1.0-26.el9.x86_64             239/267 
+  Verifying        : redhat-logos-httpd-90.6-1.el9.noarch               240/267 
+  Verifying        : rpm-ostree-2026.1-5.el9.x86_64                     241/267 
+  Verifying        : rpm-ostree-libs-2026.1-5.el9.x86_64                242/267 
+  Verifying        : scrub-2.6.1-4.el9.x86_64                           243/267 
+  Verifying        : seabios-bin-1.16.3-6.el9.noarch                    244/267 
+  Verifying        : seavgabios-bin-1.16.3-6.el9.noarch                 245/267 
+  Verifying        : skopeo-3:1.22.2-5.el9.x86_64                       246/267 
+  Verifying        : slirp4netns-1.3.4-1.el9.x86_64                     247/267 
+  Verifying        : spirv-tools-libs-2026.1-1.el9.x86_64               248/267 
+  Verifying        : sshpass-1.09-4.el9.x86_64                          249/267 
+  Verifying        : swtpm-0.8.0-2.el9_4.x86_64                         250/267 
+  Verifying        : swtpm-libs-0.8.0-2.el9_4.x86_64                    251/267 
+  Verifying        : swtpm-tools-0.8.0-2.el9_4.x86_64                   252/267 
+  Verifying        : systemtap-client-5.6-3.el9.x86_64                  253/267 
+  Verifying        : systemtap-devel-5.6-3.el9.x86_64                   254/267 
+  Verifying        : systemtap-runtime-5.6-3.el9.x86_64                 255/267 
+  Verifying        : tbb-2020.3-9.el9.x86_64                            256/267 
+  Verifying        : usbredir-0.13.0-2.el9.x86_64                       257/267 
+  Verifying        : virt-install-5.1.0-1.el9.noarch                    258/267 
+  Verifying        : virt-manager-common-5.1.0-1.el9.noarch             259/267 
+  Verifying        : virtiofsd-1.13.3-1.el9.x86_64                      260/267 
+  Verifying        : webkit2gtk3-jsc-2.54.3-1.el9_9.x86_64              261/267 
+  Verifying        : weldr-client-35.12-4.el9_6.x86_64                  262/267 
+  Verifying        : xkeyboard-config-2.33-2.el9.noarch                 263/267 
+  Verifying        : xorriso-1.5.4-5.el9_5.x86_64                       264/267 
+  Verifying        : xz-devel-5.2.5-10.el9.x86_64                       265/267 
+  Verifying        : xz-lzma-compat-5.2.5-10.el9.x86_64                 266/267 
+  Verifying        : zlib-devel-1.2.11-40.el9.x86_64                    267/267 
+
+Installed:
+  aardvark-dns-3:1.17.1-1.el9.x86_64                                            
+  abattis-cantarell-fonts-0.301-4.el9.noarch                                    
+  adobe-source-code-pro-fonts-2.030.1.050-12.el9.1.noarch                       
+  ansible-core-1:2.14.18-6.el9.x86_64                                           
+  apr-1.7.0-12.el9_3.x86_64                                                     
+  apr-util-1.6.1-23.el9_8.1.x86_64                                              
+  apr-util-bdb-1.6.1-23.el9_8.1.x86_64                                          
+  apr-util-openssl-1.6.1-23.el9_8.1.x86_64                                      
+  avahi-libs-0.8-24.el9.x86_64                                                  
+  bison-3.7.4-5.el9.x86_64                                                      
+  boost-filesystem-1.75.0-14.el9.x86_64                                         
+  boost-iostreams-1.75.0-14.el9.x86_64                                          
+  boost-system-1.75.0-14.el9.x86_64                                             
+  boost-thread-1.75.0-14.el9.x86_64                                             
+  bootc-1.17.5-1.el9.x86_64                                                     
+  bootupd-0.2.35-2.el9.x86_64                                                   
+  bubblewrap-0.6.3-1.el9_9.1.x86_64                                             
+  bzip2-1.0.8-11.el9.x86_64                                                     
+  capstone-4.0.2-13.el9_8.x86_64                                                
+  composefs-1.0.8-1.el9.x86_64                                                  
+  composefs-libs-1.0.8-1.el9.x86_64                                             
+  conmon-3:2.2.1-2.el9.x86_64                                                   
+  container-selinux-4:2.250.0-1.el9.noarch                                      
+  containers-common-5:5.8-2.el9.x86_64                                          
+  cpp-11.5.0-17.el9_9.x86_64                                                    
+  criu-3.19-6.el9.x86_64                                                        
+  criu-libs-3.19-6.el9.x86_64                                                   
+  crun-1.29.1-1.el9.x86_64                                                      
+  cryptsetup-2.8.8-1.el9.x86_64                                                 
+  cyrus-sasl-gssapi-2.1.27-22.el9.x86_64                                        
+  daxctl-libs-82-1.el9.x86_64                                                   
+  device-mapper-event-9:1.02.207-6.el9_9.1.x86_64                               
+  device-mapper-event-libs-9:1.02.207-6.el9_9.1.x86_64                          
+  device-mapper-multipath-libs-0.8.7-48.el9.x86_64                              
+  device-mapper-persistent-data-1.1.0-1.el9.x86_64                              
+  dnsmasq-2.85-21.el9_9.x86_64                                                  
+  dosfstools-4.2-3.el9.x86_64                                                   
+  dyninst-13.0.0-1.el9.x86_64                                                   
+  edk2-ovmf-20241117-10.el9.noarch                                              
+  elfutils-devel-0.197-1.el9.x86_64                                             
+  elfutils-libelf-devel-0.197-1.el9.x86_64                                      
+  flac-libs-1.3.3-10.el9_2.1.x86_64                                             
+  flex-2.6.4-9.el9.x86_64                                                       
+  fonts-filesystem-1:2.0.5-7.el9.1.noarch                                       
+  fuse-2.9.9-17.el9.x86_64                                                      
+  fuse-common-3.10.2-9.el9.x86_64                                               
+  fuse-overlayfs-1.17-1.el9.x86_64                                              
+  fuse3-3.10.2-9.el9.x86_64                                                     
+  fuse3-libs-3.10.2-9.el9.x86_64                                                
+  gcc-11.5.0-17.el9_9.x86_64                                                    
+  glib-networking-2.68.3-3.el9_9.1.x86_64                                       
+  glibc-devel-2.34-290.el9_9.x86_64                                             
+  glibc-headers-2.34-290.el9_9.x86_64                                           
+  gnutls-dane-3.8.10-9.el9_8.x86_64                                             
+  gnutls-utils-3.8.10-9.el9_8.x86_64                                            
+  gsettings-desktop-schemas-40.0-8.el9.x86_64                                   
+  gsm-1.0.19-6.el9.x86_64                                                       
+  httpd-2.4.62-17.el9_9.x86_64                                                  
+  httpd-core-2.4.62-17.el9_9.x86_64                                             
+  httpd-filesystem-2.4.62-17.el9_9.noarch                                       
+  httpd-tools-2.4.62-17.el9_9.x86_64                                            
+  ipxe-roms-qemu-20200823-9.git4bd064de.el9.noarch                              
+  iscsi-initiator-utils-6.2.1.13-0.gita65ce4b.el9.x86_64                        
+  iscsi-initiator-utils-iscsiuio-6.2.1.13-0.gita65ce4b.el9.x86_64               
+  isns-utils-libs-0.101-5.el9.x86_64                                            
+  isomd5sum-1:1.2.3-14.el9.x86_64                                               
+  kernel-devel-5.14.0-769.el9.x86_64                                            
+  kernel-headers-5.14.0-769.el9.x86_64                                          
+  libX11-1.8.12-2.el9.x86_64                                                    
+  libX11-common-1.8.12-2.el9.noarch                                             
+  libX11-xcb-1.8.12-2.el9.x86_64                                                
+  libXau-1.0.9-8.el9.x86_64                                                     
+  libXext-1.3.4-8.el9.x86_64                                                    
+  libXxf86vm-1.1.4-18.el9.x86_64                                                
+  libaio-0.3.112-1.el9.x86_64                                                   
+  libasyncns-0.8-22.el9.x86_64                                                  
+  libblkio-1.5.0-1.el9.x86_64                                                   
+  libburn-1.5.4-5.el9.x86_64                                                    
+  libepoxy-1.5.5-4.el9.x86_64                                                   
+  libfdt-1.6.0-7.el9.x86_64                                                     
+  libglvnd-1:1.3.4-1.el9.x86_64                                                 
+  libglvnd-egl-1:1.3.4-1.el9.x86_64                                             
+  libglvnd-glx-1:1.3.4-1.el9.x86_64                                             
+  libisoburn-1.5.4-5.el9_5.x86_64                                               
+  libisofs-1.5.4-4.el9.x86_64                                                   
+  libmpc-1.2.1-4.el9.x86_64                                                     
+  libnbd-1.20.3-4.el9.x86_64                                                    
+  libnet-1.2-7.el9.x86_64                                                       
+  libnvme-1.16.2-1.el9.x86_64                                                   
+  libogg-2:1.3.4-6.el9.x86_64                                                   
+  libosinfo-1.10.0-1.el9.x86_64                                                 
+  libpkgconf-1.7.3-10.el9.x86_64                                                
+  libpmem-1.12.1-1.el9.x86_64                                                   
+  libpng-2:1.6.37-17.el9.x86_64                                                 
+  libproxy-0.4.15-35.el9.x86_64                                                 
+  libproxy-webkitgtk4-0.4.15-35.el9.x86_64                                      
+  librados2-2:16.2.4-5.el9.x86_64                                               
+  librbd1-2:16.2.4-5.el9.x86_64                                                 
+  librdmacm-61.0-3.el9.x86_64                                                   
+  libslirp-4.4.0-8.el9.x86_64                                                   
+  libsndfile-1.0.31-10.el9.x86_64                                               
+  libsoup-2.72.0-24.el9.x86_64                                                  
+  libtpms-0.9.1-6.20211126git1ff6fe1f43.el9.x86_64                              
+  libvirt-client-11.10.0-20.el9.x86_64                                          
+  libvirt-daemon-11.10.0-20.el9.x86_64                                          
+  libvirt-daemon-common-11.10.0-20.el9.x86_64                                   
+  libvirt-daemon-driver-interface-11.10.0-20.el9.x86_64                         
+  libvirt-daemon-driver-network-11.10.0-20.el9.x86_64                           
+  libvirt-daemon-driver-nodedev-11.10.0-20.el9.x86_64                           
+  libvirt-daemon-driver-nwfilter-11.10.0-20.el9.x86_64                          
+  libvirt-daemon-driver-qemu-11.10.0-20.el9.x86_64                              
+  libvirt-daemon-driver-secret-11.10.0-20.el9.x86_64                            
+  libvirt-daemon-driver-storage-11.10.0-20.el9.x86_64                           
+  libvirt-daemon-driver-storage-core-11.10.0-20.el9.x86_64                      
+  libvirt-daemon-driver-storage-disk-11.10.0-20.el9.x86_64                      
+  libvirt-daemon-driver-storage-iscsi-11.10.0-20.el9.x86_64                     
+  libvirt-daemon-driver-storage-logical-11.10.0-20.el9.x86_64                   
+  libvirt-daemon-driver-storage-mpath-11.10.0-20.el9.x86_64                     
+  libvirt-daemon-driver-storage-rbd-11.10.0-20.el9.x86_64                       
+  libvirt-daemon-driver-storage-scsi-11.10.0-20.el9.x86_64                      
+  libvirt-daemon-kvm-11.10.0-20.el9.x86_64                                      
+  libvirt-daemon-lock-11.10.0-20.el9.x86_64                                     
+  libvirt-daemon-log-11.10.0-20.el9.x86_64                                      
+  libvirt-daemon-plugin-lockd-11.10.0-20.el9.x86_64                             
+  libvirt-daemon-proxy-11.10.0-20.el9.x86_64                                    
+  libvirt-libs-11.10.0-20.el9.x86_64                                            
+  libvirt-ssh-proxy-11.10.0-20.el9.x86_64                                       
+  libvorbis-1:1.3.7-5.el9.x86_64                                                
+  libwayland-client-1.21.0-1.el9.x86_64                                         
+  libxcb-1.13.1-9.el9.x86_64                                                    
+  libxcrypt-devel-4.4.18-3.el9.x86_64                                           
+  libxkbcommon-1.0.3-4.el9.x86_64                                               
+  libxshmfence-1.3-10.el9.x86_64                                                
+  libzstd-devel-1.5.5-1.el9.x86_64                                              
+  llvm-filesystem-23.1.3-1.el9.x86_64                                           
+  llvm-libs-23.1.3-1.el9.x86_64                                                 
+  lorax-34.9.33-1.el9.x86_64                                                    
+  lorax-templates-generic-34.9.33-1.el9.x86_64                                  
+  lorax-templates-rhel-9.7-3.el9.noarch                                         
+  lvm2-9:2.03.33-6.el9_9.1.x86_64                                               
+  lvm2-libs-9:2.03.33-6.el9_9.1.x86_64                                          
+  lzop-1.04-8.el9.x86_64                                                        
+  m4-1.4.19-1.el9.x86_64                                                        
+  mailcap-2.1.49-5.el9.noarch                                                   
+  make-1:4.3-8.el9.x86_64                                                       
+  mdevctl-1.3.0-1.el9.x86_64                                                    
+  mesa-dri-drivers-26.1.1-1.el9.x86_64                                          
+  mesa-filesystem-26.1.1-1.el9.x86_64                                           
+  mesa-libEGL-26.1.1-1.el9.x86_64                                               
+  mesa-libGL-26.1.1-1.el9.x86_64                                                
+  mesa-libgbm-26.1.1-1.el9.x86_64                                               
+  mod_http2-2.0.26-8.el9.x86_64                                                 
+  mod_lua-2.4.62-17.el9_9.x86_64                                                
+  mtools-4.0.26-5.el9_7.x86_64                                                  
+  nbdkit-1.38.5-12.el9.x86_64                                                   
+  nbdkit-basic-filters-1.38.5-12.el9.x86_64                                     
+  nbdkit-basic-plugins-1.38.5-12.el9.x86_64                                     
+  nbdkit-curl-plugin-1.38.5-12.el9.x86_64                                       
+  nbdkit-selinux-1.38.5-12.el9.noarch                                           
+  nbdkit-server-1.38.5-12.el9.x86_64                                            
+  nbdkit-ssh-plugin-1.38.5-12.el9.x86_64                                        
+  ndctl-libs-82-1.el9.x86_64                                                    
+  netavark-3:1.17.2-3.el9.x86_64                                                
+  nmap-ncat-3:7.92-5.el9.x86_64                                                 
+  nspr-4.39.0-5.el9_6.x86_64                                                    
+  nss-3.124.0-5.el9_6.x86_64                                                    
+  nss-softokn-3.124.0-5.el9_6.x86_64                                            
+  nss-softokn-freebl-3.124.0-5.el9_6.x86_64                                     
+  nss-sysinit-3.124.0-5.el9_6.x86_64                                            
+  nss-util-3.124.0-5.el9_6.x86_64                                               
+  numad-0.5-50.20251104git.el9.x86_64                                           
+  openssl-devel-1:3.5.9-2.el9_9.x86_64                                          
+  opus-1.3.1-10.el9.x86_64                                                      
+  osbuild-196-1.el9.x86_64                                                      
+  osbuild-composer-176-1.el9.x86_64                                             
+  osbuild-composer-core-176-1.el9.x86_64                                        
+  osbuild-composer-worker-176-1.el9.x86_64                                      
+  osbuild-depsolve-dnf-196-1.el9.x86_64                                         
+  osbuild-initrd-196-1.el9.x86_64                                               
+  osbuild-luks2-196-1.el9.x86_64                                                
+  osbuild-lvm2-196-1.el9.x86_64                                                 
+  osbuild-ostree-196-1.el9.x86_64                                               
+  osbuild-selinux-196-1.el9.x86_64                                              
+  osinfo-db-20260812-1.el9.noarch                                               
+  osinfo-db-tools-1.10.0-1.el9.x86_64                                           
+  ostree-2026.7-2.el9.x86_64                                                    
+  ostree-libs-2026.7-2.el9.x86_64                                               
+  passt-0^20260728.gf8df3f1-1.el9.x86_64                                        
+  passt-selinux-0^20260728.gf8df3f1-1.el9.noarch                                
+  pbzip2-1.1.13-6.el9.x86_64                                                    
+  pixman-0.40.0-6.el9.x86_64                                                    
+  pkgconf-1.7.3-10.el9.x86_64                                                   
+  pkgconf-m4-1.7.3-10.el9.noarch                                                
+  pkgconf-pkg-config-1.7.3-10.el9.x86_64                                        
+  podman-6:5.8.5-5.el9_9.x86_64                                                 
+  policycoreutils-python-utils-3.6-9.el9.noarch                                 
+  polkit-0.117-16.el9.x86_64                                                    
+  polkit-pkla-compat-0.1-21.el9.x86_64                                          
+  protobuf-c-1.3.3-13.el9.x86_64                                                
+  pulseaudio-libs-15.0-3.el9.x86_64                                             
+  python3-argcomplete-1.12.0-5.el9.noarch                                       
+  python3-cffi-1.14.5-5.el9.x86_64                                              
+  python3-cryptography-36.0.1-5.el9.x86_64                                      
+  python3-kickstart-3.32.16-1.el9.noarch                                        
+  python3-libvirt-11.10.0-2.el9.x86_64                                          
+  python3-mako-1.1.4-6.el9.noarch                                               
+  python3-osbuild-196-1.el9.x86_64                                              
+  python3-packaging-20.9-5.el9.noarch                                           
+  python3-ply-3.11-14.el9.noarch                                                
+  python3-pycdlib-1.11.0-5.el9.noarch                                           
+  python3-pycparser-2.20-6.el9.noarch                                           
+  python3-pyparsing-2.4.7-9.el9.noarch                                          
+  python3-resolvelib-0.5.4-5.el9.noarch                                         
+  python3-tomli-2.0.1-5.el9.noarch                                              
+  qemu-img-17:10.1.0-26.el9.x86_64                                              
+  qemu-kvm-17:10.1.0-26.el9.x86_64                                              
+  qemu-kvm-audio-pa-17:10.1.0-26.el9.x86_64                                     
+  qemu-kvm-block-blkio-17:10.1.0-26.el9.x86_64                                  
+  qemu-kvm-block-rbd-17:10.1.0-26.el9.x86_64                                    
+  qemu-kvm-common-17:10.1.0-26.el9.x86_64                                       
+  qemu-kvm-core-17:10.1.0-26.el9.x86_64                                         
+  qemu-kvm-device-display-virtio-gpu-17:10.1.0-26.el9.x86_64                    
+  qemu-kvm-device-display-virtio-gpu-pci-17:10.1.0-26.el9.x86_64                
+  qemu-kvm-device-display-virtio-vga-17:10.1.0-26.el9.x86_64                    
+  qemu-kvm-device-usb-host-17:10.1.0-26.el9.x86_64                              
+  qemu-kvm-device-usb-redirect-17:10.1.0-26.el9.x86_64                          
+  qemu-kvm-docs-17:10.1.0-26.el9.x86_64                                         
+  qemu-kvm-tools-17:10.1.0-26.el9.x86_64                                        
+  qemu-kvm-ui-egl-headless-17:10.1.0-26.el9.x86_64                              
+  qemu-kvm-ui-opengl-17:10.1.0-26.el9.x86_64                                    
+  qemu-pr-helper-17:10.1.0-26.el9.x86_64                                        
+  redhat-logos-httpd-90.6-1.el9.noarch                                          
+  rpm-ostree-2026.1-5.el9.x86_64                                                
+  rpm-ostree-libs-2026.1-5.el9.x86_64                                           
+  scrub-2.6.1-4.el9.x86_64                                                      
+  seabios-bin-1.16.3-6.el9.noarch                                               
+  seavgabios-bin-1.16.3-6.el9.noarch                                            
+  shadow-utils-subid-2:4.9-17.el9.x86_64                                        
+  skopeo-3:1.22.2-5.el9.x86_64                                                  
+  slirp4netns-1.3.4-1.el9.x86_64                                                
+  spirv-tools-libs-2026.1-1.el9.x86_64                                          
+  sshpass-1.09-4.el9.x86_64                                                     
+  swtpm-0.8.0-2.el9_4.x86_64                                                    
+  swtpm-libs-0.8.0-2.el9_4.x86_64                                               
+  swtpm-tools-0.8.0-2.el9_4.x86_64                                              
+  syslinux-6.04-0.24.el9.x86_64                                                 
+  syslinux-nonlinux-6.04-0.24.el9.noarch                                        
+  systemd-container-252-79.el9_9.1.x86_64                                       
+  systemtap-client-5.6-3.el9.x86_64                                             
+  systemtap-devel-5.6-3.el9.x86_64                                              
+  systemtap-runtime-5.6-3.el9.x86_64                                            
+  tbb-2020.3-9.el9.x86_64                                                       
+  unbound-libs-1.26.1-1.el9_9.x86_64                                            
+  unzip-6.0-60.el9.x86_64                                                       
+  usbredir-0.13.0-2.el9.x86_64                                                  
+  virt-install-5.1.0-1.el9.noarch                                               
+  virt-manager-common-5.1.0-1.el9.noarch                                        
+  virtiofsd-1.13.3-1.el9.x86_64                                                 
+  webkit2gtk3-jsc-2.54.3-1.el9_9.x86_64                                         
+  weldr-client-35.12-4.el9_6.x86_64                                             
+  xkeyboard-config-2.33-2.el9.noarch                                            
+  xorriso-1.5.4-5.el9_5.x86_64                                                  
+  xz-devel-5.2.5-10.el9.x86_64                                                  
+  xz-lzma-compat-5.2.5-10.el9.x86_64                                            
+  zip-3.0-35.el9.x86_64                                                         
+  zlib-devel-1.2.11-40.el9.x86_64                                               
+  zstd-1.5.5-1.el9.x86_64                                                       
+
+Complete!
+++ seq 0 30
++ for _ in $(seq 0 30)
++ ansible-galaxy collection install community.general community.libvirt
+Starting galaxy collection install process
+Process install dependency map
+Starting collection install process
+Downloading https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/community-libvirt-2.4.0.tar.gz to /root/.ansible/tmp/ansible-local-29955atnvfgal/tmphpxacks8/community-libvirt-2.4.0-x5nzoege
+Installing 'community.libvirt:2.4.0' to '/root/.ansible/collections/ansible_collections/community/libvirt'
+community.libvirt:2.4.0 was installed successfully
+Downloading https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/community-general-14.1.0.tar.gz to /root/.ansible/tmp/ansible-local-29955atnvfgal/tmphpxacks8/community-general-14.1.0-rbdfapij
+Installing 'community.general:14.1.0' to '/root/.ansible/collections/ansible_collections/community/general'
+community.general:14.1.0 was installed successfully
+Downloading https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/community-library_inventory_filtering_v1-1.1.5.tar.gz to /root/.ansible/tmp/ansible-local-29955atnvfgal/tmphpxacks8/community-library_inventory_filtering_v1-1.1.5-xp0ikwyx
+Installing 'community.library_inventory_filtering_v1:1.1.5' to '/root/.ansible/collections/ansible_collections/community/library_inventory_filtering_v1'
+community.library_inventory_filtering_v1:1.1.5 was installed successfully
++ install_result=0
++ [[ 0 == 0 ]]
++ break
++ USE_COMPOSE_RPMS=false
++ [[ -n '' ]]
++ GREENBOOT_PACKAGES_URL=
++ PR_NUMBER=
++ GUEST_REPO_ID=
++ GUEST_REPO_BASEOS_URL=
++ GUEST_REPO_APPSTREAM_URL=
++ sudo mkdir -p /etc/osbuild-composer/repositories
++ case "${ID}-${VERSION_ID}" in
+unsupported distro: rhel-9.10
++ echo 'unsupported distro: rhel-9.10'
++ exit 1
